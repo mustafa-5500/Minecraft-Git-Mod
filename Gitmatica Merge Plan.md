@@ -83,7 +83,7 @@ This gives you git‑like ergonomics without hand‑building a Brigadier node pe
 ## Revised phased plan (Litematica add‑on + in‑chat CLI)
 
 ### Phase 0 — Add‑on skeleton (unchanged)
-- [ ] Fork Minecraft‑Git‑Mod into a Litematica add‑on project.
+- [x] Fork Minecraft‑Git‑Mod into a Litematica add‑on project.
 - [ ] Adopt Gitmatica’s build stack: Fabric Loom, Java 25, MC 26.2, Litematica + MaLiLib as `modImplementation`.
 - [ ] Add Mixin config if hooking Litematica selection/lifecycle.
 - [ ] Pin Litematica 0.28.8 / MaLiLib 0.29.6 (Gitmatica’s targets).
