@@ -1,107 +1,138 @@
 plugins {
-    // The -remap variant is used for obfuscated Minecraft versions such as 1.21.x.
-    // Use 'net.fabricmc.fabric-loom' for the unobfuscated 26.x versions.
-    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
-    id 'maven-publish'
+    id "net.fabricmc.fabric-loom" version "1.17.+"
+    id "maven-publish"
 }
 
-version = project.mod_version
-group = project.maven_group
-
-base {
-    archivesName = project.archives_base_name
-}
-
-// Loom adds the Minecraft, Mojang and Fabric repositories for you.
-// JGit and its transitive libraries come from Maven Central.
 repositories {
     mavenCentral()
-}
-
-loom {
-    // Keep client-only code in src/client so it never loads on a dedicated server.
-    splitEnvironmentSourceSets()
-
-    mods {
-        "minecraftgit" {
-            sourceSet sourceSets.main
-            sourceSet sourceSets.client
-        }
+    mavenLocal()
+    maven {
+        url = "https://masa.dy.fi/maven/sakura-ryoko"
+        content { includeGroupAndSubgroups("fi.dy.masa") }
+    }
+    maven {
+        url = "https://maven.fallenbreath.me/releases"
+        content { includeGroupAndSubgroups("me.fallenbreath") }
+    }
+    maven {
+        url = "https://maven.terraformersmc.com/releases/"
+        content { includeGroupAndSubgroups("com.terraformersmc") }
     }
 }
 
 dependencies {
-    // Versions are defined in gradle.properties. Check https://fabricmc.net/develop
-    // for the latest combination for your Minecraft version.
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
-    mappings loom.officialMojangMappings()
-    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    implementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
+    implementation "com.google.code.findbugs:jsr305:3.0.2"
 
-    // Fabric API is required for client commands, events and lifecycle hooks.
-    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+    implementation "fi.dy.masa.malilib:malilib-fabric-${project.minecraft_version_out}:${project.malilib_version}"
+    implementation "fi.dy.masa.litematica:litematica-fabric-${project.minecraft_version_out}:${project.litematica_version}"
 
-    // JGit is a pure-Java Git implementation, so the mod does not need a Git
-    // executable on the player's machine. JavaEWAH is one of JGit's runtime
-    // dependencies and is not present in Minecraft, so both are nested in the
-    // remapped mod jar by Loom's `include` configuration.
-    implementation "org.eclipse.jgit:org.eclipse.jgit:${project.jgit_version}"
-    include "org.eclipse.jgit:org.eclipse.jgit:${project.jgit_version}"
-    include "com.googlecode.javaewah:JavaEWAH:${project.javaewah_version}"
+    implementation "org.eclipse.jgit:org.eclipse.jgit:7.6.0.202603022253-r"
+    include "org.eclipse.jgit:org.eclipse.jgit:7.6.0.202603022253-r"
+    include "com.googlecode.javaewah:JavaEWAH:1.2.3"
 
-    // Pure-JVM tests for coordinate math, CSV round-trips and JGit repositories.
-    testImplementation "org.junit.jupiter:junit-jupiter:${project.junit_version}"
-    testRuntimeOnly "org.junit.platform:junit-platform-launcher:${project.junit_platform_version}"
+    compileOnly "com.terraformersmc:modmenu:${project.mod_menu_version}"
 }
 
-tasks.named('test') {
-    useJUnitPlatform()
-    testLogging {
-        events 'failed'
-        exceptionFormat 'full'
+loom {
+    runs {
+        client {
+            if (project.hasProperty("gitmaticaAuditMixins")) {
+                vmArg "-Dgitmatica.auditMixins=true"
+            }
+        }
     }
 }
 
-// ---------------------------------------------------------------------------
-// Resource processing - inject Gradle properties into fabric.mod.json
-// ---------------------------------------------------------------------------
-def resourceProperties = [
-        version          : project.version,
-        minecraft_version: project.minecraft_version,
-        loader_version   : project.loader_version,
-        java_version     : project.java_version
-]
+sourceSets {
+    integrationTest {
+        java.srcDir file("src/integrationTest/java")
+        resources.srcDir file("src/integrationTest/resources")
+        compileClasspath += sourceSets.main.output + configurations.runtimeClasspath
+        runtimeClasspath += output + compileClasspath
+    }
+}
+
+tasks.register("integrationTest", JavaExec) {
+    group = "verification"
+    description = "Runs Gitmatica integration tests without mocks."
+    classpath = sourceSets.integrationTest.runtimeClasspath
+    mainClass = "me.arnavpmr.lvc.LvcRepositoryIntegrationTest"
+}
+
+check.dependsOn integrationTest
+
+base {
+    group = "${project.group}.${project.mod_id}"
+    archivesName = "${project.mod_file_name}-${project.minecraft_version_out}"
+    version = project.mod_version
+}
 
 processResources {
-    inputs.properties(resourceProperties)
+    inputs.properties([
+            mod_id: project.mod_id,
+            mod_name: project.mod_name,
+            mod_version: project.mod_version,
+            author: project.author,
+            minecraft_version: project.minecraft_version,
+            fabric_loader_version: project.fabric_loader_version,
+            litematica_version: project.litematica_version,
+            malilib_version: project.malilib_version
+    ])
 
-    filesMatching('fabric.mod.json') {
-        expand(resourceProperties)
+    filesMatching("fabric.mod.json") {
+        expand([
+                mod_id: project.mod_id,
+                mod_name: project.mod_name,
+                mod_version: project.mod_version,
+                author: project.author,
+                minecraft_version: project.minecraft_version,
+                fabric_loader_version: project.fabric_loader_version,
+                litematica_version: project.litematica_version,
+                malilib_version: project.malilib_version
+        ])
     }
 }
 
-// ---------------------------------------------------------------------------
-// Compilation settings
-// ---------------------------------------------------------------------------
 tasks.withType(JavaCompile).configureEach {
-    options.encoding = 'UTF-8'
-    options.release = project.java_version.toInteger()
+    options.encoding = "UTF-8"
+    options.release = 25
 }
 
 java {
-    toolchain {
-        languageVersion = JavaLanguageVersion.of(project.java_version.toInteger())
-    }
-    // Also publish a sources jar; Loom includes it in the build.
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
     withSourcesJar()
 }
 
-// ---------------------------------------------------------------------------
-// Publishing
-// ---------------------------------------------------------------------------
+jar {
+    archiveClassifier = "dev"
+    from("LICENSE.txt") {
+        rename { "${it}_${base.archivesName.get()}" }
+    }
+    from("NOTICE.md") {
+        rename { "${it}_${base.archivesName.get()}" }
+    }
+}
+
+tasks.register("releaseJar", Jar) {
+    group = "build"
+    description = "Creates the installable Gitmatica addon jar with nested libraries."
+    archiveClassifier = ""
+    dependsOn tasks.named("jar")
+    from({ zipTree(tasks.named("jar").get().archiveFile.get().asFile) })
+    exclude "META-INF/*.SF", "META-INF/*.DSA", "META-INF/*.RSA", "META-INF/*.EC", "META-INF/INDEX.LIST"
+}
+
+tasks.named("assemble") {
+    dependsOn tasks.named("releaseJar")
+}
+
 publishing {
     publications {
-        create('mavenJava', MavenPublication) {
-            artifactId = project.archives_base_name
+        mavenJava(MavenPublication) {
+            artifactId = base.archivesName.get()
             from components.java
         }
     }
@@ -129,4 +160,48 @@ tasks.register('devLog', Exec) {
     }
 
     commandLine(['python', *scriptArgs])
+}
+
+// ---------------------------------------------------------------------------
+// Documentation
+// ---------------------------------------------------------------------------
+tasks.register('doc', Exec) {
+    group = 'documentation'
+    description = "Create or Update the documentation files (Documentation/)"
+    workingDir = projectDir
+
+    def scriptArgs = ["${projectDir}/Utils/documentation-generator/generate_docs.py"]
+    scriptArgs += "${projectDir}/src"
+    scriptArgs += "${projectDir}/wiki/Documentation"
+
+    commandLine(['python', *scriptArgs]) 
+}
+
+// ---------------------------------------------------------------------------
+// Decomposition Diagrams
+// ---------------------------------------------------------------------------
+tasks.register('decomp', Exec) {
+    group = 'documentation'
+    description = "Create or Update the decomposition diagram files (Documentation/)"
+    workingDir = projectDir
+
+    def scriptArgs = ["${projectDir}/Utils/decomposition-generator/generate_decomp.py"]
+    scriptArgs += "${projectDir}/src"
+    scriptArgs += "${projectDir}/wiki/Documentation"
+
+    commandLine(['python', *scriptArgs]) 
+}
+
+// ---------------------------------------------------------------------------
+// Render Decomposition Diagrams
+// ---------------------------------------------------------------------------
+tasks.register('renderDecomp', Exec) {
+    group = 'documentation'
+    description = "Create or Update the decomposition diagram files (Documentation/)"
+    workingDir = projectDir
+
+    def scriptArgs = ["${projectDir}/Utils/decomposition-generator/render_decomp_png.py"]
+    scriptArgs += "${projectDir}/wiki/Documentation"
+
+    commandLine(['python', *scriptArgs]) 
 }
