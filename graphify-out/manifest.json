@@ -1,0 +1,2107 @@
+{
+  "src/client/java/org/almond/minecraftgit/client/GitServices.java": {
+    "mtime": 1795360621.4059112,
+    "seen": 1795364298.1212747,
+    "ast_hash": "8d7e03631fffd498dbca301f40ad61cf",
+    "semantic_hash": "8d7e03631fffd498dbca301f40ad61cf"
+  },
+  "src/client/java/org/almond/minecraftgit/client/Messages.java": {
+    "mtime": 1795360621.417942,
+    "seen": 1795364298.1219008,
+    "ast_hash": "77bdb216051f172299df25d742a720c8",
+    "semantic_hash": "77bdb216051f172299df25d742a720c8"
+  },
+  "src/client/java/org/almond/minecraftgit/client/MinecraftGitClient.java": {
+    "mtime": 1795360621.42636,
+    "seen": 1795364298.122198,
+    "ast_hash": "641c9cfe20da6a84225f1bf7cd806575",
+    "semantic_hash": "641c9cfe20da6a84225f1bf7cd806575"
+  },
+  "src/client/java/org/almond/minecraftgit/client/WorldContext.java": {
+    "mtime": 1795360621.4318435,
+    "seen": 1795364298.1225026,
+    "ast_hash": "12f5acc76b206ee2444507bce93fa473",
+    "semantic_hash": "12f5acc76b206ee2444507bce93fa473"
+  },
+  "src/client/java/org/almond/minecraftgit/client/command/CommandSupport.java": {
+    "mtime": 1795360621.4403346,
+    "seen": 1795364298.1227653,
+    "ast_hash": "b76fd334356f8023ec695cee36f5ccd3",
+    "semantic_hash": "b76fd334356f8023ec695cee36f5ccd3"
+  },
+  "src/client/java/org/almond/minecraftgit/client/command/CommitCommands.java": {
+    "mtime": 1795360621.4468668,
+    "seen": 1795364298.1230295,
+    "ast_hash": "0fbc313cfc52ed0ed1ba15ff9db7a37b",
+    "semantic_hash": "0fbc313cfc52ed0ed1ba15ff9db7a37b"
+  },
+  "src/client/java/org/almond/minecraftgit/client/command/GitCommand.java": {
+    "mtime": 1795360621.455384,
+    "seen": 1795364298.1233008,
+    "ast_hash": "2906be6e49a0c5133d25541ded907056",
+    "semantic_hash": "2906be6e49a0c5133d25541ded907056"
+  },
+  "src/client/java/org/almond/minecraftgit/client/command/PullCommands.java": {
+    "mtime": 1795360621.4649117,
+    "seen": 1795364298.12356,
+    "ast_hash": "ad929c663c06dc905b663690d96f13c8",
+    "semantic_hash": "ad929c663c06dc905b663690d96f13c8"
+  },
+  "src/client/java/org/almond/minecraftgit/client/command/RepoCommands.java": {
+    "mtime": 1795360621.4754186,
+    "seen": 1795364298.1238163,
+    "ast_hash": "5520f202edb1e062fab28230b6c71f7c",
+    "semantic_hash": "5520f202edb1e062fab28230b6c71f7c"
+  },
+  "src/client/java/org/almond/minecraftgit/client/command/SelectionCommands.java": {
+    "mtime": 1795360621.4835663,
+    "seen": 1795364298.1240785,
+    "ast_hash": "2dd6d8ea45e1c8b380eedf6c57e5ec31",
+    "semantic_hash": "2dd6d8ea45e1c8b380eedf6c57e5ec31"
+  },
+  "src/client/java/org/almond/minecraftgit/client/command/StagingCommands.java": {
+    "mtime": 1795360621.4907076,
+    "seen": 1795364298.1243455,
+    "ast_hash": "e850a47c1bd7b6b1f97d6252872e6ce7",
+    "semantic_hash": "e850a47c1bd7b6b1f97d6252872e6ce7"
+  },
+  "src/client/java/org/almond/minecraftgit/client/command/StatusCommands.java": {
+    "mtime": 1795360621.4992266,
+    "seen": 1795364298.1246052,
+    "ast_hash": "166a8938ac3c1752b8a573909677992d",
+    "semantic_hash": "166a8938ac3c1752b8a573909677992d"
+  },
+  "src/client/java/org/almond/minecraftgit/client/selection/SelectionManager.java": {
+    "mtime": 1795360621.508746,
+    "seen": 1795364298.124849,
+    "ast_hash": "3e40db55434615daecb1969684a0c2b1",
+    "semantic_hash": "3e40db55434615daecb1969684a0c2b1"
+  },
+  "src/client/java/org/almond/minecraftgit/client/selection/SelectionRenderer.java": {
+    "mtime": 1795360621.5177698,
+    "seen": 1795364298.1251142,
+    "ast_hash": "fa9c9e13c584bca6b8ceb1bc36f81a03",
+    "semantic_hash": "fa9c9e13c584bca6b8ceb1bc36f81a03"
+  },
+  "src/client/java/org/almond/minecraftgit/client/selection/WandEvents.java": {
+    "mtime": 1795360621.5262907,
+    "seen": 1795364298.1253824,
+    "ast_hash": "99557a7c78cb9c8328eab329d9c25481",
+    "semantic_hash": "99557a7c78cb9c8328eab329d9c25481"
+  },
+  "src/client/java/org/almond/minecraftgit/client/selection/WandItem.java": {
+    "mtime": 1795360621.5338037,
+    "seen": 1795364298.1256533,
+    "ast_hash": "fa4a476dd9c579c7ef5c9a920f02fdda",
+    "semantic_hash": "fa4a476dd9c579c7ef5c9a920f02fdda"
+  },
+  "src/client/java/org/almond/minecraftgit/client/world/ApplyService.java": {
+    "mtime": 1795360621.5463233,
+    "seen": 1795364298.1259012,
+    "ast_hash": "2cf379a80cda99ebaad3203298c50e0b",
+    "semantic_hash": "2cf379a80cda99ebaad3203298c50e0b"
+  },
+  "src/client/java/org/almond/minecraftgit/client/world/WorldAccess.java": {
+    "mtime": 1795360621.553835,
+    "seen": 1795364298.1261847,
+    "ast_hash": "99520e517e99bf741617a762495159e6",
+    "semantic_hash": "99520e517e99bf741617a762495159e6"
+  },
+  "src/integrationTest/java/fi/dy/masa/litematica/schematic/verifier/LvcVerifierHiddenMismatchIntegrationTest.java": {
+    "mtime": 1795362297.8831608,
+    "seen": 1795364298.1264424,
+    "ast_hash": "80670858bb52b7ab2826328c0e0936e2",
+    "semantic_hash": "80670858bb52b7ab2826328c0e0936e2"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/FakeWorldReader.java": {
+    "mtime": 1795362297.8907065,
+    "seen": 1795364298.1267447,
+    "ast_hash": "fd14d6985b691dcfb0c40c2aac39af69",
+    "semantic_hash": "fd14d6985b691dcfb0c40c2aac39af69"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/IntegrationTestSupport.java": {
+    "mtime": 1795362297.8939867,
+    "seen": 1795364298.1270313,
+    "ast_hash": "c76336b6e163a56a8c4d1bfb41006da5",
+    "semantic_hash": "c76336b6e163a56a8c4d1bfb41006da5"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcBlockInspectionIntegrationTest.java": {
+    "mtime": 1795362297.8977575,
+    "seen": 1795364298.1273005,
+    "ast_hash": "6e0658bcfae5056941a33836a949f1f3",
+    "semantic_hash": "6e0658bcfae5056941a33836a949f1f3"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcBranchIntegrationTest.java": {
+    "mtime": 1795362297.9017293,
+    "seen": 1795364298.1275601,
+    "ast_hash": "1f554ed3956bcc2666c16ac4d09a1feb",
+    "semantic_hash": "1f554ed3956bcc2666c16ac4d09a1feb"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcCheckoutUndoIntegrationTest.java": {
+    "mtime": 1795362297.9058692,
+    "seen": 1795364298.127807,
+    "ast_hash": "50f879a59e5c7b56d529c1754f5583c8",
+    "semantic_hash": "50f879a59e5c7b56d529c1754f5583c8"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcFriendlyErrorsIntegrationTest.java": {
+    "mtime": 1795362297.909995,
+    "seen": 1795364298.1280804,
+    "ast_hash": "6dbca374af38c163ee9b06f9b07ec935",
+    "semantic_hash": "6dbca374af38c163ee9b06f9b07ec935"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcIntegrationFixtures.java": {
+    "mtime": 1795362297.913041,
+    "seen": 1795364298.12832,
+    "ast_hash": "7acdb5c30589574000bbaf88a8617125",
+    "semantic_hash": "7acdb5c30589574000bbaf88a8617125"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcIntegrationTestSuite.java": {
+    "mtime": 1795362297.9160788,
+    "seen": 1795364298.1285615,
+    "ast_hash": "93d2ecd89d02a07c061714b8e022604e",
+    "semantic_hash": "93d2ecd89d02a07c061714b8e022604e"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcMergeIntegrationTest.java": {
+    "mtime": 1795362297.9198296,
+    "seen": 1795364298.128807,
+    "ast_hash": "1573c6e3cac16783fbbd309d5c57e848",
+    "semantic_hash": "1573c6e3cac16783fbbd309d5c57e848"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcOperationRecoveryIntegrationTest.java": {
+    "mtime": 1795362297.9234216,
+    "seen": 1795364298.1290493,
+    "ast_hash": "0d15059df0354546a9ad383c175c438e",
+    "semantic_hash": "0d15059df0354546a9ad383c175c438e"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcProjectRepositoryIntegrationTest.java": {
+    "mtime": 1795362297.9270022,
+    "seen": 1795364298.1295512,
+    "ast_hash": "9591b1c2917e757b3abf168c36b29a1e",
+    "semantic_hash": "9591b1c2917e757b3abf168c36b29a1e"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcRemoteSparsePlannerIntegrationTest.java": {
+    "mtime": 1795362297.9305863,
+    "seen": 1795364298.1299713,
+    "ast_hash": "ab35aa931e4e8ee97eb2837239ea9e3e",
+    "semantic_hash": "ab35aa931e4e8ee97eb2837239ea9e3e"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcRepositoryIntegrationTest.java": {
+    "mtime": 1795362297.933606,
+    "seen": 1795364298.1302423,
+    "ast_hash": "e226bc8d4875d6c6b4771d8e09854547",
+    "semantic_hash": "e226bc8d4875d6c6b4771d8e09854547"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcRepositoryTestSupport.java": {
+    "mtime": 1795362297.9371457,
+    "seen": 1795364298.1304922,
+    "ast_hash": "1138a8f5b407ccb2d095d69bbdc40b9d",
+    "semantic_hash": "1138a8f5b407ccb2d095d69bbdc40b9d"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcSemanticCaptureScanIntegrationTest.java": {
+    "mtime": 1795362297.9401684,
+    "seen": 1795364298.1307347,
+    "ast_hash": "2a5dee7c597a61a030229456df4df344",
+    "semantic_hash": "2a5dee7c597a61a030229456df4df344"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcSemanticChunkStorageIntegrationTest.java": {
+    "mtime": 1795362297.9437053,
+    "seen": 1795364298.130968,
+    "ast_hash": "9332b2b9bc2ccab3591dfadb3cfd328b",
+    "semantic_hash": "9332b2b9bc2ccab3591dfadb3cfd328b"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcSemanticManifestIntegrationTest.java": {
+    "mtime": 1795362297.9483669,
+    "seen": 1795364298.1312325,
+    "ast_hash": "a36b6298724d427cb65062f354183886",
+    "semantic_hash": "a36b6298724d427cb65062f354183886"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcSemanticOverlayCacheIntegrationTest.java": {
+    "mtime": 1795362297.9509323,
+    "seen": 1795364298.1314697,
+    "ast_hash": "da5a46ab8547d28202cb98b23b783462",
+    "semantic_hash": "da5a46ab8547d28202cb98b23b783462"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcSemanticRepositoryLifecycleIntegrationTest.java": {
+    "mtime": 1795362297.9548018,
+    "seen": 1795364298.1317198,
+    "ast_hash": "58758aa35e578f624f52da6555af56b9",
+    "semantic_hash": "58758aa35e578f624f52da6555af56b9"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcSemanticSchematicIntegrationTest.java": {
+    "mtime": 1795362297.9584112,
+    "seen": 1795364298.131961,
+    "ast_hash": "f41b227eb096bfd12660557f93001b57",
+    "semantic_hash": "f41b227eb096bfd12660557f93001b57"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcSemanticStorageIntegrationTest.java": {
+    "mtime": 1795362297.961046,
+    "seen": 1795364298.1321914,
+    "ast_hash": "8f04a75833110626a729a176ebbbed5a",
+    "semantic_hash": "8f04a75833110626a729a176ebbbed5a"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcSemanticTestSupport.java": {
+    "mtime": 1795362297.9655905,
+    "seen": 1795364298.1324556,
+    "ast_hash": "cfac4f669204bcb6ce2a15101ebb8b8b",
+    "semantic_hash": "cfac4f669204bcb6ce2a15101ebb8b8b"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcTaskRegistryIntegrationTest.java": {
+    "mtime": 1795362297.9693754,
+    "seen": 1795364298.132697,
+    "ast_hash": "b97fea34708fb8b8dbc7ab9bf3083920",
+    "semantic_hash": "b97fea34708fb8b8dbc7ab9bf3083920"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/LvcVerifierStartGuardIntegrationTest.java": {
+    "mtime": 1795362297.9719038,
+    "seen": 1795364298.1330013,
+    "ast_hash": "6a5aa881bb356ed166b57c19136a5c27",
+    "semantic_hash": "6a5aa881bb356ed166b57c19136a5c27"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/diff/LvcSpatialDiffGroupsIntegrationTest.java": {
+    "mtime": 1795362297.9781544,
+    "seen": 1795364298.1334393,
+    "ast_hash": "090d2f19734f74cdc5f88f3c671c5ba6",
+    "semantic_hash": "090d2f19734f74cdc5f88f3c671c5ba6"
+  },
+  "src/integrationTest/java/me/arnavpmr/lvc/task/LvcTaskEpochAssertions.java": {
+    "mtime": 1795362297.984699,
+    "seen": 1795364298.1337447,
+    "ast_hash": "3f8add9b938120a59e350a0d03ad4e12",
+    "semantic_hash": "3f8add9b938120a59e350a0d03ad4e12"
+  },
+  "src/main/java/me/arnavpmr/lvc/Gitmatica.java": {
+    "mtime": 1795362297.9984715,
+    "seen": 1795364298.1340058,
+    "ast_hash": "f190d3b60bee66c33f83f2a874addb66",
+    "semantic_hash": "f190d3b60bee66c33f83f2a874addb66"
+  },
+  "src/main/java/me/arnavpmr/lvc/LvcDiagnostics.java": {
+    "mtime": 1795362298.0023513,
+    "seen": 1795364298.1342652,
+    "ast_hash": "e1f9915a9cd04b2ac787e48bcd8827b8",
+    "semantic_hash": "e1f9915a9cd04b2ac787e48bcd8827b8"
+  },
+  "src/main/java/me/arnavpmr/lvc/LvcFriendlyErrors.java": {
+    "mtime": 1795362298.0063758,
+    "seen": 1795364298.134515,
+    "ast_hash": "5b24a31970159b1f8bdc73867134cc85",
+    "semantic_hash": "5b24a31970159b1f8bdc73867134cc85"
+  },
+  "src/main/java/me/arnavpmr/lvc/LvcPlayerIdentity.java": {
+    "mtime": 1795362298.008402,
+    "seen": 1795364298.134756,
+    "ast_hash": "e6bad81d4721f8da6057bcc454f29c7d",
+    "semantic_hash": "e6bad81d4721f8da6057bcc454f29c7d"
+  },
+  "src/main/java/me/arnavpmr/lvc/LvcReference.java": {
+    "mtime": 1795362298.012049,
+    "seen": 1795364298.1349943,
+    "ast_hash": "251ae0c78b834af3f7d2c775315d1d55",
+    "semantic_hash": "251ae0c78b834af3f7d2c775315d1d55"
+  },
+  "src/main/java/me/arnavpmr/lvc/LvcUserActionException.java": {
+    "mtime": 1795362298.015331,
+    "seen": 1795364298.1352797,
+    "ast_hash": "0ec4f0b1bf3edf01bd1b2b1e3e647709",
+    "semantic_hash": "0ec4f0b1bf3edf01bd1b2b1e3e647709"
+  },
+  "src/main/java/me/arnavpmr/lvc/capture/LvcBlockStateOnlyWorldReader.java": {
+    "mtime": 1795362298.024415,
+    "seen": 1795364298.1356318,
+    "ast_hash": "0934efc6d3c4d142d0ef4317d1fc3057",
+    "semantic_hash": "0934efc6d3c4d142d0ef4317d1fc3057"
+  },
+  "src/main/java/me/arnavpmr/lvc/capture/LvcCaptureEngine.java": {
+    "mtime": 1795362298.030084,
+    "seen": 1795364298.1360261,
+    "ast_hash": "2b0ffc1ae7364ce58bf1d7b99ecf91f6",
+    "semantic_hash": "2b0ffc1ae7364ce58bf1d7b99ecf91f6"
+  },
+  "src/main/java/me/arnavpmr/lvc/capture/LvcCapturePlanner.java": {
+    "mtime": 1795362298.0361342,
+    "seen": 1795364298.1363149,
+    "ast_hash": "1effdd759edcaf9e0ba63bdc428c1b88",
+    "semantic_hash": "1effdd759edcaf9e0ba63bdc428c1b88"
+  },
+  "src/main/java/me/arnavpmr/lvc/capture/LvcCaptureSession.java": {
+    "mtime": 1795362298.0396214,
+    "seen": 1795364298.1365693,
+    "ast_hash": "daceb763022f961c6d08d8513821d0e7",
+    "semantic_hash": "daceb763022f961c6d08d8513821d0e7"
+  },
+  "src/main/java/me/arnavpmr/lvc/capture/LvcMinecraftWorldReader.java": {
+    "mtime": 1795362298.042725,
+    "seen": 1795364298.1368167,
+    "ast_hash": "b1248bc3548917de9355dce877790944",
+    "semantic_hash": "b1248bc3548917de9355dce877790944"
+  },
+  "src/main/java/me/arnavpmr/lvc/capture/LvcServuxBulkEntityCache.java": {
+    "mtime": 1795362298.0445676,
+    "seen": 1795364298.1370897,
+    "ast_hash": "6b3a44c67321eb8cf15f556eb31825c3",
+    "semantic_hash": "6b3a44c67321eb8cf15f556eb31825c3"
+  },
+  "src/main/java/me/arnavpmr/lvc/capture/LvcServuxWorldReader.java": {
+    "mtime": 1795362298.048704,
+    "seen": 1795364298.137355,
+    "ast_hash": "a1616a2952000885372400c4987971a2",
+    "semantic_hash": "a1616a2952000885372400c4987971a2"
+  },
+  "src/main/java/me/arnavpmr/lvc/capture/LvcSiteWorkPlan.java": {
+    "mtime": 1795362298.0517647,
+    "seen": 1795364298.1376157,
+    "ast_hash": "6fb212881365caa5c91381f22c7a9475",
+    "semantic_hash": "6fb212881365caa5c91381f22c7a9475"
+  },
+  "src/main/java/me/arnavpmr/lvc/capture/LvcWorldReader.java": {
+    "mtime": 1795362298.0548387,
+    "seen": 1795364298.1379025,
+    "ast_hash": "6ecc2932c741e7e1db707aa74de7f817",
+    "semantic_hash": "6ecc2932c741e7e1db707aa74de7f817"
+  },
+  "src/main/java/me/arnavpmr/lvc/config/LvcConfigs.java": {
+    "mtime": 1795362298.0617633,
+    "seen": 1795364298.138162,
+    "ast_hash": "835de32a4165c3de9657d6edaf9aa93a",
+    "semantic_hash": "835de32a4165c3de9657d6edaf9aa93a"
+  },
+  "src/main/java/me/arnavpmr/lvc/config/LvcHotkeys.java": {
+    "mtime": 1795362298.0652633,
+    "seen": 1795364298.1384363,
+    "ast_hash": "914cd2a66871874c4efed60d780ac8f7",
+    "semantic_hash": "914cd2a66871874c4efed60d780ac8f7"
+  },
+  "src/main/java/me/arnavpmr/lvc/config/LvcInputHandler.java": {
+    "mtime": 1795362298.070208,
+    "seen": 1795364298.1386755,
+    "ast_hash": "94d0129828742db61702b1e07a2097bb",
+    "semantic_hash": "94d0129828742db61702b1e07a2097bb"
+  },
+  "src/main/java/me/arnavpmr/lvc/config/LvcKeyCallbacks.java": {
+    "mtime": 1795362298.073885,
+    "seen": 1795364298.1389136,
+    "ast_hash": "07ebad63a87323129db57527db44dd31",
+    "semantic_hash": "07ebad63a87323129db57527db44dd31"
+  },
+  "src/main/java/me/arnavpmr/lvc/diff/LvcSpatialDiffGroups.java": {
+    "mtime": 1795362298.093261,
+    "seen": 1795364298.1391773,
+    "ast_hash": "1367b0da9acb58ec9a36d0746bdeafda",
+    "semantic_hash": "1367b0da9acb58ec9a36d0746bdeafda"
+  },
+  "src/main/java/me/arnavpmr/lvc/diff/LvcVerifierDiffGroups.java": {
+    "mtime": 1795362298.0983589,
+    "seen": 1795364298.1394234,
+    "ast_hash": "3f037e9975eff6a0cfb1f2830d2e8517",
+    "semantic_hash": "3f037e9975eff6a0cfb1f2830d2e8517"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcBranchMergeConflictResolution.java": {
+    "mtime": 1795362298.1054187,
+    "seen": 1795364298.1396708,
+    "ast_hash": "f1355f2ef446b331bb813a6b5df41170",
+    "semantic_hash": "f1355f2ef446b331bb813a6b5df41170"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcBranchMergeOps.java": {
+    "mtime": 1795362298.1089685,
+    "seen": 1795364298.1399279,
+    "ast_hash": "926350489abc04b760c47a1af1d92031",
+    "semantic_hash": "926350489abc04b760c47a1af1d92031"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcBranchMergeResult.java": {
+    "mtime": 1795362298.1125286,
+    "seen": 1795364298.140175,
+    "ast_hash": "2a7c93cd6094d699a0a41b976cbede26",
+    "semantic_hash": "2a7c93cd6094d699a0a41b976cbede26"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcBranchMergeStatus.java": {
+    "mtime": 1795362298.1157837,
+    "seen": 1795364298.1404467,
+    "ast_hash": "949821f99f0998c76eb550a90ddbefbe",
+    "semantic_hash": "949821f99f0998c76eb550a90ddbefbe"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcCommitInfo.java": {
+    "mtime": 1795362298.1203332,
+    "seen": 1795364298.140703,
+    "ast_hash": "b0ae06dbf30983f66093800b9c251f52",
+    "semantic_hash": "b0ae06dbf30983f66093800b9c251f52"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcGitBranchMetadata.java": {
+    "mtime": 1795362298.12438,
+    "seen": 1795364298.1409526,
+    "ast_hash": "6b4738955ee0c6b1edb9bc4509c37280",
+    "semantic_hash": "6b4738955ee0c6b1edb9bc4509c37280"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcGitBranchOps.java": {
+    "mtime": 1795362298.1279392,
+    "seen": 1795364298.1412103,
+    "ast_hash": "a8c60d44b6405fbad918dfbbaa2d1c61",
+    "semantic_hash": "a8c60d44b6405fbad918dfbbaa2d1c61"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcGitHeadSnapshot.java": {
+    "mtime": 1795362298.1299732,
+    "seen": 1795364298.1414504,
+    "ast_hash": "b2cd880cf7fd0e8f842bce6eaa0a5f9d",
+    "semantic_hash": "b2cd880cf7fd0e8f842bce6eaa0a5f9d"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcGitHistoryOps.java": {
+    "mtime": 1795362298.1335213,
+    "seen": 1795364298.141717,
+    "ast_hash": "8d5d6e8cc7caad6f703e011775cdbd6e",
+    "semantic_hash": "8d5d6e8cc7caad6f703e011775cdbd6e"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcGitRemoteOps.java": {
+    "mtime": 1795362298.1370432,
+    "seen": 1795364298.1419652,
+    "ast_hash": "53b63cbe559fb92091874b5c5d021295",
+    "semantic_hash": "53b63cbe559fb92091874b5c5d021295"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcGitTreeReader.java": {
+    "mtime": 1795362298.1400669,
+    "seen": 1795364298.1422372,
+    "ast_hash": "e0be7e6f54a6adac57e629abd13f6984",
+    "semantic_hash": "e0be7e6f54a6adac57e629abd13f6984"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcGitUndoOps.java": {
+    "mtime": 1795362298.1441877,
+    "seen": 1795364298.1424778,
+    "ast_hash": "bfc43f3d163420cb41b3f1bb566ff5e7",
+    "semantic_hash": "bfc43f3d163420cb41b3f1bb566ff5e7"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcLatestCommitUndoResult.java": {
+    "mtime": 1795362298.14635,
+    "seen": 1795364298.142739,
+    "ast_hash": "9afff59ff6db1c2c5921b851642b1c92",
+    "semantic_hash": "9afff59ff6db1c2c5921b851642b1c92"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcLatestCommitUndoTarget.java": {
+    "mtime": 1795362298.147868,
+    "seen": 1795364298.14299,
+    "ast_hash": "e7d70d48413722e135e3b58ec3c2cec7",
+    "semantic_hash": "e7d70d48413722e135e3b58ec3c2cec7"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcMergeConflictException.java": {
+    "mtime": 1795362298.1509385,
+    "seen": 1795364298.1432652,
+    "ast_hash": "17c30b84c34226a4966e6821ca217ef8",
+    "semantic_hash": "17c30b84c34226a4966e6821ca217ef8"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcMergeObjectResolver.java": {
+    "mtime": 1795362298.1590173,
+    "seen": 1795364298.1435108,
+    "ast_hash": "ad753ea96ffca021402efec2dbce2ed5",
+    "semantic_hash": "ad753ea96ffca021402efec2dbce2ed5"
+  },
+  "src/main/java/me/arnavpmr/lvc/git/LvcSemanticMergeEngine.java": {
+    "mtime": 1795362298.1645696,
+    "seen": 1795364298.1437583,
+    "ast_hash": "092c356980989ab29c29c9689da2419f",
+    "semantic_hash": "092c356980989ab29c29c9689da2419f"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GitmaticaButtonIcons.java": {
+    "mtime": 1795362298.1716728,
+    "seen": 1795364298.1440182,
+    "ast_hash": "55cfc4642fbad7603e02c2c57ff58358",
+    "semantic_hash": "55cfc4642fbad7603e02c2c57ff58358"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GitmaticaIcons.java": {
+    "mtime": 1795362298.1752062,
+    "seen": 1795364298.1442728,
+    "ast_hash": "8f32bf68d087c11183c22943511b7517",
+    "semantic_hash": "8f32bf68d087c11183c22943511b7517"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcChangeViewer.java": {
+    "mtime": 1795362298.1812677,
+    "seen": 1795364298.1445186,
+    "ast_hash": "57e6931330ff27ae6c1b7dfa73ec3ddb",
+    "semantic_hash": "57e6931330ff27ae6c1b7dfa73ec3ddb"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcCommitMessageDialog.java": {
+    "mtime": 1795362298.1852963,
+    "seen": 1795364298.1447794,
+    "ast_hash": "83244e6254caed6362c5e681de852504",
+    "semantic_hash": "83244e6254caed6362c5e681de852504"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcConfigs.java": {
+    "mtime": 1795362298.188834,
+    "seen": 1795364298.1450288,
+    "ast_hash": "f9f0768f64d1d3476ea073dfa51ef8c8",
+    "semantic_hash": "f9f0768f64d1d3476ea073dfa51ef8c8"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcConfirmAction.java": {
+    "mtime": 1795362298.1939046,
+    "seen": 1795364298.1452947,
+    "ast_hash": "401503df738785bf02a061526235a4de",
+    "semantic_hash": "401503df738785bf02a061526235a4de"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcDeleteBranchDialog.java": {
+    "mtime": 1795362298.2004533,
+    "seen": 1795364298.145533,
+    "ast_hash": "d526f06c8a0f6eb7d66190d3de0071a4",
+    "semantic_hash": "d526f06c8a0f6eb7d66190d3de0071a4"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcDeleteVersionDialog.java": {
+    "mtime": 1795362298.2039979,
+    "seen": 1795364298.1457872,
+    "ast_hash": "a3995dd9adf8115f96c1af7ef4156bc5",
+    "semantic_hash": "a3995dd9adf8115f96c1af7ef4156bc5"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcMergeBranchDialog.java": {
+    "mtime": 1795362298.2075107,
+    "seen": 1795364298.1460378,
+    "ast_hash": "8f3383de49a2ac24c8e8af37135cdbb2",
+    "semantic_hash": "8f3383de49a2ac24c8e8af37135cdbb2"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcMergeConflictDialog.java": {
+    "mtime": 1795362298.2125795,
+    "seen": 1795364298.146283,
+    "ast_hash": "5761b868aa031e2c55d71953826e4cea",
+    "semantic_hash": "5761b868aa031e2c55d71953826e4cea"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcNoticeDialog.java": {
+    "mtime": 1795362298.2155807,
+    "seen": 1795364298.1465292,
+    "ast_hash": "bf0b0db00d63d97e4e4ac6c513b355dd",
+    "semantic_hash": "bf0b0db00d63d97e4e4ac6c513b355dd"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcPanelDialog.java": {
+    "mtime": 1795362298.2201283,
+    "seen": 1795364298.1467712,
+    "ast_hash": "31587be685718991d18e850fbbc48074",
+    "semantic_hash": "31587be685718991d18e850fbbc48074"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcProjectBrowser.java": {
+    "mtime": 1795362298.2246816,
+    "seen": 1795364298.147005,
+    "ast_hash": "52e050f8277eb2e96490c2f5e4dfbaf2",
+    "semantic_hash": "52e050f8277eb2e96490c2f5e4dfbaf2"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcProjectButtonType.java": {
+    "mtime": 1795362298.2279806,
+    "seen": 1795364298.1472628,
+    "ast_hash": "d431f06319e7ddac55d518be91890f22",
+    "semantic_hash": "d431f06319e7ddac55d518be91890f22"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcProjectCommandListeners.java": {
+    "mtime": 1795362298.231256,
+    "seen": 1795364298.1475012,
+    "ast_hash": "871ed76f705023d4e4626d4bfd5eec54",
+    "semantic_hash": "871ed76f705023d4e4626d4bfd5eec54"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcProjectController.java": {
+    "mtime": 1795362298.2338347,
+    "seen": 1795364298.147742,
+    "ast_hash": "3527867dd8a28675c5dee152109ee0d9",
+    "semantic_hash": "3527867dd8a28675c5dee152109ee0d9"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcProjectEditor.java": {
+    "mtime": 1795362298.2402272,
+    "seen": 1795364298.148029,
+    "ast_hash": "9a382bb68eba0c089c22bbf2a105f110",
+    "semantic_hash": "9a382bb68eba0c089c22bbf2a105f110"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcProjectManager.java": {
+    "mtime": 1795362298.2438667,
+    "seen": 1795364298.1483724,
+    "ast_hash": "55b61478e6565b2fc3836db77dd75673",
+    "semantic_hash": "55b61478e6565b2fc3836db77dd75673"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcRecoveryDialog.java": {
+    "mtime": 1795362298.2474089,
+    "seen": 1795364298.1486487,
+    "ast_hash": "9983ca91ee1bc2ca52a43880741457c6",
+    "semantic_hash": "9983ca91ee1bc2ca52a43880741457c6"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcRenameBranchDialog.java": {
+    "mtime": 1795362298.251022,
+    "seen": 1795364298.1488845,
+    "ast_hash": "fdee63b8c2a0a817dd3c425effd300c3",
+    "semantic_hash": "fdee63b8c2a0a817dd3c425effd300c3"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcTextInputDialog.java": {
+    "mtime": 1795362298.2540843,
+    "seen": 1795364298.1491446,
+    "ast_hash": "b9480df69666f51dbd35e8137dc6b5a0",
+    "semantic_hash": "b9480df69666f51dbd35e8137dc6b5a0"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/GuiLvcWarningConfirmDialog.java": {
+    "mtime": 1795362298.257086,
+    "seen": 1795364298.1493883,
+    "ast_hash": "a3e39a966adf9f4e2345deea6cd57c64",
+    "semantic_hash": "a3e39a966adf9f4e2345deea6cd57c64"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcAreaWorkflow.java": {
+    "mtime": 1795362298.2603638,
+    "seen": 1795364298.149624,
+    "ast_hash": "285b04411af9c67239bc18b2cceba915",
+    "semantic_hash": "285b04411af9c67239bc18b2cceba915"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcButtonRowLayout.java": {
+    "mtime": 1795362298.2639008,
+    "seen": 1795364298.149865,
+    "ast_hash": "ef367530f5a79f960f2d9c82b6e0680a",
+    "semantic_hash": "ef367530f5a79f960f2d9c82b6e0680a"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcChangeViewerStateStore.java": {
+    "mtime": 1795362298.2674277,
+    "seen": 1795364298.1501086,
+    "ast_hash": "7241cccd542420c311859750b8b90b27",
+    "semantic_hash": "7241cccd542420c311859750b8b90b27"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcCheckoutWorkflow.java": {
+    "mtime": 1795362298.269447,
+    "seen": 1795364298.1503475,
+    "ast_hash": "7ff548294005ce4c0c2e58dd4fd586fc",
+    "semantic_hash": "7ff548294005ce4c0c2e58dd4fd586fc"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcCreateProjectAction.java": {
+    "mtime": 1795362298.2716246,
+    "seen": 1795364298.1505961,
+    "ast_hash": "4cff74b72828be1bbbbd1c11268971cc",
+    "semantic_hash": "4cff74b72828be1bbbbd1c11268971cc"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcGuiMessages.java": {
+    "mtime": 1795362298.2756462,
+    "seen": 1795364298.1508427,
+    "ast_hash": "b185bfa772bed61bbb4ae6a8e0bbf777",
+    "semantic_hash": "b185bfa772bed61bbb4ae6a8e0bbf777"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcGuiText.java": {
+    "mtime": 1795362298.2782023,
+    "seen": 1795364298.1511002,
+    "ast_hash": "e2fa7fee149d66009a6a2ef1bf95f222",
+    "semantic_hash": "e2fa7fee149d66009a6a2ef1bf95f222"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcHotkeyActions.java": {
+    "mtime": 1795362298.2817688,
+    "seen": 1795364298.1513648,
+    "ast_hash": "0baf8cd7233f321edd8874164700f117",
+    "semantic_hash": "0baf8cd7233f321edd8874164700f117"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcInterruptedOperationPrompts.java": {
+    "mtime": 1795362298.2847745,
+    "seen": 1795364298.151616,
+    "ast_hash": "c00006e6725c81a67b11328a628227ed",
+    "semantic_hash": "c00006e6725c81a67b11328a628227ed"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcMergeWorkflow.java": {
+    "mtime": 1795362298.288453,
+    "seen": 1795364298.1518617,
+    "ast_hash": "9f33128abef5662af3a4812d7daea66e",
+    "semantic_hash": "9f33128abef5662af3a4812d7daea66e"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcOperationCoordinator.java": {
+    "mtime": 1795362298.2923417,
+    "seen": 1795364298.1521056,
+    "ast_hash": "06c6ee96c8d49fa172265dc0483cb66c",
+    "semantic_hash": "06c6ee96c8d49fa172265dc0483cb66c"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcProjectRecoveryWorkflow.java": {
+    "mtime": 1795362298.295517,
+    "seen": 1795364298.152358,
+    "ast_hash": "70ea506596ab6f57aefaafc04000db26",
+    "semantic_hash": "70ea506596ab6f57aefaafc04000db26"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcSchematicPlacementRowActions.java": {
+    "mtime": 1795362298.299059,
+    "seen": 1795364298.152637,
+    "ast_hash": "684ec1415cf38bbd143ed475a4056d4d",
+    "semantic_hash": "684ec1415cf38bbd143ed475a4056d4d"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcScrollbarMath.java": {
+    "mtime": 1795362298.302081,
+    "seen": 1795364298.1528761,
+    "ast_hash": "38cf5671a22d86270dc8c92fd97f9e4b",
+    "semantic_hash": "38cf5671a22d86270dc8c92fd97f9e4b"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcVerifierStartWorkflow.java": {
+    "mtime": 1795362298.304474,
+    "seen": 1795364298.1531174,
+    "ast_hash": "fc874a58679c99f24a5a50013c8370f6",
+    "semantic_hash": "fc874a58679c99f24a5a50013c8370f6"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcVersionDeleteWorkflow.java": {
+    "mtime": 1795362298.3080182,
+    "seen": 1795364298.1533825,
+    "ast_hash": "c1da22faf132d5057c3936edc9cc774a",
+    "semantic_hash": "c1da22faf132d5057c3936edc9cc774a"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/LvcVersionWorkflow.java": {
+    "mtime": 1795362298.3114433,
+    "seen": 1795364298.1536164,
+    "ast_hash": "c761fde6e39d34c74c596ea4357398a1",
+    "semantic_hash": "c761fde6e39d34c74c596ea4357398a1"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/LvcChangeEntry.java": {
+    "mtime": 1795362298.3171425,
+    "seen": 1795364298.1538627,
+    "ast_hash": "a6483bcaac4e124d2ba9604cd4a9a226",
+    "semantic_hash": "a6483bcaac4e124d2ba9604cd4a9a226"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/LvcChangeViewerView.java": {
+    "mtime": 1795362298.3201628,
+    "seen": 1795364298.1541321,
+    "ast_hash": "0bb98e270cc7a952fabfe5e799096bb4",
+    "semantic_hash": "0bb98e270cc7a952fabfe5e799096bb4"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetListLvcChangeViewerEntries.java": {
+    "mtime": 1795362298.325704,
+    "seen": 1795364298.1544175,
+    "ast_hash": "3d885b8247aa7556d925711ea5502a88",
+    "semantic_hash": "3d885b8247aa7556d925711ea5502a88"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcBlockPosEditor.java": {
+    "mtime": 1795362298.3282604,
+    "seen": 1795364298.154672,
+    "ast_hash": "435b93fcafa0e4e832d3a121a63e00b8",
+    "semantic_hash": "435b93fcafa0e4e832d3a121a63e00b8"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcBlockStateDiffTooltip.java": {
+    "mtime": 1795362298.3317595,
+    "seen": 1795364298.1549087,
+    "ast_hash": "3c5c13a4b8b64ec7982b436954d0e592",
+    "semantic_hash": "3c5c13a4b8b64ec7982b436954d0e592"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcBranchActionMenu.java": {
+    "mtime": 1795362298.3363204,
+    "seen": 1795364298.1551762,
+    "ast_hash": "27f0d48873998825dff964eb4b41a07e",
+    "semantic_hash": "27f0d48873998825dff964eb4b41a07e"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcBranchControls.java": {
+    "mtime": 1795362298.342406,
+    "seen": 1795364298.1554263,
+    "ast_hash": "53c994a8a4b62dee5d9c1757a3280ffa",
+    "semantic_hash": "53c994a8a4b62dee5d9c1757a3280ffa"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcBranchDropdown.java": {
+    "mtime": 1795362298.3458254,
+    "seen": 1795364298.155673,
+    "ast_hash": "a323ba3fdf31ac0e092253b4c7fc307a",
+    "semantic_hash": "a323ba3fdf31ac0e092253b4c7fc307a"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcChangeViewerEntry.java": {
+    "mtime": 1795362298.3482502,
+    "seen": 1795364298.155944,
+    "ast_hash": "5566a97dc2feec8ba1cff7117f818c63",
+    "semantic_hash": "5566a97dc2feec8ba1cff7117f818c63"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcCommitHistoryEntry.java": {
+    "mtime": 1795362298.352283,
+    "seen": 1795364298.1562002,
+    "ast_hash": "141b28903abab9e0f445a650b6cdc624",
+    "semantic_hash": "141b28903abab9e0f445a650b6cdc624"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcCommitHistoryList.java": {
+    "mtime": 1795362298.3556347,
+    "seen": 1795364298.1564786,
+    "ast_hash": "b39b3f6b39baab8ef749521a85b38708",
+    "semantic_hash": "b39b3f6b39baab8ef749521a85b38708"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcCommitMetadataPanel.java": {
+    "mtime": 1795362298.3581803,
+    "seen": 1795364298.1567159,
+    "ast_hash": "c175a74de696d3871d01fa2b816c0ca2",
+    "semantic_hash": "c175a74de696d3871d01fa2b816c0ca2"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcPopupHost.java": {
+    "mtime": 1795362298.36173,
+    "seen": 1795364298.1569817,
+    "ast_hash": "56bb1425d5c0b3638eb19b1b0e1fde3c",
+    "semantic_hash": "56bb1425d5c0b3638eb19b1b0e1fde3c"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcProjectRepositoryBrowser.java": {
+    "mtime": 1795362298.3650987,
+    "seen": 1795364298.1572475,
+    "ast_hash": "375e6dd0393d0fa7c23fd2866dd11315",
+    "semantic_hash": "375e6dd0393d0fa7c23fd2866dd11315"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcProjectSubRegion.java": {
+    "mtime": 1795362298.3686335,
+    "seen": 1795364298.1574905,
+    "ast_hash": "3056e9e8f6d0bad552081dc42a8cf271",
+    "semantic_hash": "3056e9e8f6d0bad552081dc42a8cf271"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcProjectSubRegionList.java": {
+    "mtime": 1795362298.3716536,
+    "seen": 1795364298.1577294,
+    "ast_hash": "6b2483a4551a7be88e80e319943513fc",
+    "semantic_hash": "6b2483a4551a7be88e80e319943513fc"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcSearchableListDropdown.java": {
+    "mtime": 1795362298.3745441,
+    "seen": 1795364298.1580842,
+    "ast_hash": "83c11e2bdaabaa53892f5e88be14dba4",
+    "semantic_hash": "83c11e2bdaabaa53892f5e88be14dba4"
+  },
+  "src/main/java/me/arnavpmr/lvc/gui/widgets/WidgetLvcVerticalScrollbar.java": {
+    "mtime": 1795362298.3781087,
+    "seen": 1795364298.1583335,
+    "ast_hash": "049c83060d80c6b443023a4faf03300e",
+    "semantic_hash": "049c83060d80c6b443023a4faf03300e"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/GitmaticaHudRenderer.java": {
+    "mtime": 1795362298.3856535,
+    "seen": 1795364298.1585975,
+    "ast_hash": "7179ddfe2a17fa8ca0c85877df415ee2",
+    "semantic_hash": "7179ddfe2a17fa8ca0c85877df415ee2"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/GitmaticaInitialization.java": {
+    "mtime": 1795362298.3902888,
+    "seen": 1795364298.1588552,
+    "ast_hash": "6da581b29b911cd41eaaf7ab73e11f54",
+    "semantic_hash": "6da581b29b911cd41eaaf7ab73e11f54"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/GitmaticaMixinAudit.java": {
+    "mtime": 1795362298.3943305,
+    "seen": 1795364298.159114,
+    "ast_hash": "e1f409dd9b036b8bbab7ef22bd503770",
+    "semantic_hash": "e1f409dd9b036b8bbab7ef22bd503770"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/GitmaticaWorldLoadListener.java": {
+    "mtime": 1795362298.39846,
+    "seen": 1795364298.159401,
+    "ast_hash": "cfcbf63c53d87b9fd07b9a3a8b9ee256",
+    "semantic_hash": "cfcbf63c53d87b9fd07b9a3a8b9ee256"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/placement/GitmaticaPlacementDaemon.java": {
+    "mtime": 1795362298.41098,
+    "seen": 1795364298.1596491,
+    "ast_hash": "e6bf441b51c945c38d1ddb5bc75d31eb",
+    "semantic_hash": "e6bf441b51c945c38d1ddb5bc75d31eb"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/placement/GitmaticaPlacementTaskContext.java": {
+    "mtime": 1795362298.4145212,
+    "seen": 1795364298.1599333,
+    "ast_hash": "26a4d4c96f7f0188e09e08979df5e95f",
+    "semantic_hash": "26a4d4c96f7f0188e09e08979df5e95f"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/task/GitmaticaTaskScheduler.java": {
+    "mtime": 1795362298.4195936,
+    "seen": 1795364298.1602106,
+    "ast_hash": "33a71021cfb055b3cbb65a8e923e6e65",
+    "semantic_hash": "33a71021cfb055b3cbb65a8e923e6e65"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/task/GitmaticaTaskSchedulers.java": {
+    "mtime": 1795362298.423614,
+    "seen": 1795364298.1604948,
+    "ast_hash": "762e6a045f7a42a455be6d487b7d9660",
+    "semantic_hash": "762e6a045f7a42a455be6d487b7d9660"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/GitmaticaVerifier.java": {
+    "mtime": 1795362298.4321744,
+    "seen": 1795364298.1607463,
+    "ast_hash": "cfc3c18e6d6b3d27f9898c0a3300ccbb",
+    "semantic_hash": "cfc3c18e6d6b3d27f9898c0a3300ccbb"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/GitmaticaVerifierStartGuard.java": {
+    "mtime": 1795362298.435182,
+    "seen": 1795364298.1610465,
+    "ast_hash": "299ebcb20e874ad8361589fed9b82001",
+    "semantic_hash": "299ebcb20e874ad8361589fed9b82001"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/GitmaticaVerifierState.java": {
+    "mtime": 1795362298.4394376,
+    "seen": 1795364298.1613545,
+    "ast_hash": "d0539c749b8fcd7f964c39c801395cdf",
+    "semantic_hash": "d0539c749b8fcd7f964c39c801395cdf"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/GitmaticaVerifiers.java": {
+    "mtime": 1795362298.4433737,
+    "seen": 1795364298.161775,
+    "ast_hash": "f25727f40f1d6a9bda4c1c54b2177f4a",
+    "semantic_hash": "f25727f40f1d6a9bda4c1c54b2177f4a"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/VerifierInventoryLookup.java": {
+    "mtime": 1795362298.446392,
+    "seen": 1795364298.162115,
+    "ast_hash": "6b3e472771a610d8c5a803e17c656c20",
+    "semantic_hash": "6b3e472771a610d8c5a803e17c656c20"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/VerifierInventoryOverlay.java": {
+    "mtime": 1795362298.4498062,
+    "seen": 1795364298.1624806,
+    "ast_hash": "dafd884a7afa721d47d73e52c60cd99d",
+    "semantic_hash": "dafd884a7afa721d47d73e52c60cd99d"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/VerifierInventoryPreview.java": {
+    "mtime": 1795362298.4523659,
+    "seen": 1795364298.1628234,
+    "ast_hash": "5f633963507e17c1fc4446d59cdcd252",
+    "semantic_hash": "5f633963507e17c1fc4446d59cdcd252"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/VerifierInventorySide.java": {
+    "mtime": 1795362298.454358,
+    "seen": 1795364298.1632128,
+    "ast_hash": "a2a7d604fa98e638edf9c06baeccdd0b",
+    "semantic_hash": "a2a7d604fa98e638edf9c06baeccdd0b"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/VerifierInventorySlotDiff.java": {
+    "mtime": 1795362298.4578972,
+    "seen": 1795364298.1637478,
+    "ast_hash": "529901d3bbc1b39a5b65814eb7ad0ba8",
+    "semantic_hash": "529901d3bbc1b39a5b65814eb7ad0ba8"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/VerifierMismatchMetadata.java": {
+    "mtime": 1795362298.4599328,
+    "seen": 1795364298.164276,
+    "ast_hash": "085ca750a662272264362b00b3c151f4",
+    "semantic_hash": "085ca750a662272264362b00b3c151f4"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/litematica/verifier/VerifierRenderFilter.java": {
+    "mtime": 1795362298.46468,
+    "seen": 1795364298.1647477,
+    "ast_hash": "ad86775ac1337f2f0923ee7d54f51b43",
+    "semantic_hash": "ad86775ac1337f2f0923ee7d54f51b43"
+  },
+  "src/main/java/me/arnavpmr/lvc/integration/modmenu/GitmaticaModMenuIntegration.java": {
+    "mtime": 1795362298.4682121,
+    "seen": 1795364298.165017,
+    "ast_hash": "55495509062ee44a890aac090e17276f",
+    "semantic_hash": "55495509062ee44a890aac090e17276f"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/access/PlacementManagerDaemonAccess.java": {
+    "mtime": 1795362298.475289,
+    "seen": 1795364298.1653094,
+    "ast_hash": "5ef102872940eb301fa15e0e173cdd21",
+    "semantic_hash": "5ef102872940eb301fa15e0e173cdd21"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/gui/MixinGuiMainMenu.java": {
+    "mtime": 1795362298.481145,
+    "seen": 1795364298.165582,
+    "ast_hash": "e70ff23a1f4572e232b933c5a7c8ddd6",
+    "semantic_hash": "e70ff23a1f4572e232b933c5a7c8ddd6"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/gui/MixinGuiSchematicSaveBase.java": {
+    "mtime": 1795362298.4852006,
+    "seen": 1795364298.165867,
+    "ast_hash": "42b987e5c3abb4a79896330b5b6cefec",
+    "semantic_hash": "42b987e5c3abb4a79896330b5b6cefec"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/gui/widget/MixinBlockMismatchInfo.java": {
+    "mtime": 1795362298.4912665,
+    "seen": 1795364298.1661456,
+    "ast_hash": "56c9e7527548d8b823abe0ef30b706fd",
+    "semantic_hash": "56c9e7527548d8b823abe0ef30b706fd"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/gui/widget/MixinWidgetSchematicEntry.java": {
+    "mtime": 1795362298.4947832,
+    "seen": 1795364298.166434,
+    "ast_hash": "1c662cd9eaffcae617ad90068e5c5a03",
+    "semantic_hash": "1c662cd9eaffcae617ad90068e5c5a03"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/gui/widget/MixinWidgetSchematicPlacement.java": {
+    "mtime": 1795362298.4988933,
+    "seen": 1795364298.1667175,
+    "ast_hash": "53054a42ebdc95c782815a448ae6ef23",
+    "semantic_hash": "53054a42ebdc95c782815a448ae6ef23"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/hotkey/MixinKeyCallbackHotkeys.java": {
+    "mtime": 1795362298.5055196,
+    "seen": 1795364298.166986,
+    "ast_hash": "ccf31a52756d37e778e39a9a2ffd5af5",
+    "semantic_hash": "ccf31a52756d37e778e39a9a2ffd5af5"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/inventory/MixinAbstractContainerScreenInventory.java": {
+    "mtime": 1795362298.5106022,
+    "seen": 1795364298.167282,
+    "ast_hash": "682f6d0d7308d667c318735a03f396f6",
+    "semantic_hash": "682f6d0d7308d667c318735a03f396f6"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/inventory/MixinClientPacketListenerInventory.java": {
+    "mtime": 1795362298.5136247,
+    "seen": 1795364298.1675704,
+    "ast_hash": "ba3de4d34215aab02516a5643f30d8b0",
+    "semantic_hash": "ba3de4d34215aab02516a5643f30d8b0"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/inventory/MixinGuiGraphicsExtractorVerifierInventory.java": {
+    "mtime": 1795362298.5171473,
+    "seen": 1795364298.1678214,
+    "ast_hash": "b42eb89a14b8bd4776f9676bacb87790",
+    "semantic_hash": "b42eb89a14b8bd4776f9676bacb87790"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/inventory/MixinGuiRendererVerifierInventory.java": {
+    "mtime": 1795362298.5201712,
+    "seen": 1795364298.1680999,
+    "ast_hash": "620af8e9fad2c5ea9944e82fb627fc97",
+    "semantic_hash": "620af8e9fad2c5ea9944e82fb627fc97"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/inventory/MixinInventoryOverlayVerifierEmptySlots.java": {
+    "mtime": 1795362298.5227058,
+    "seen": 1795364298.1683712,
+    "ast_hash": "53d1b0557f6add41da3e68d00f404ba6",
+    "semantic_hash": "53d1b0557f6add41da3e68d00f404ba6"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/inventory/MixinInventoryOverlayVerifierInventory.java": {
+    "mtime": 1795362298.525715,
+    "seen": 1795364298.1686475,
+    "ast_hash": "6266f76a9962511765799812856ec058",
+    "semantic_hash": "6266f76a9962511765799812856ec058"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/inventory/MixinMinecraftGui.java": {
+    "mtime": 1795362298.5282795,
+    "seen": 1795364298.1689324,
+    "ast_hash": "a6a4f27f71fba627e56ad7d15fd567c4",
+    "semantic_hash": "a6a4f27f71fba627e56ad7d15fd567c4"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/inventory/MixinMultiPlayerGameModeInventory.java": {
+    "mtime": 1795362298.5312164,
+    "seen": 1795364298.1692154,
+    "ast_hash": "43fc3abedbf133ff161f983371f4c78b",
+    "semantic_hash": "43fc3abedbf133ff161f983371f4c78b"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/lifecycle/MixinEntityDataManager.java": {
+    "mtime": 1795362298.5362377,
+    "seen": 1795364298.1694775,
+    "ast_hash": "383b585576ea3a98ec80b537afa6ff01",
+    "semantic_hash": "383b585576ea3a98ec80b537afa6ff01"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/network/MixinServuxLitematicaHandler.java": {
+    "mtime": 1795362298.5418673,
+    "seen": 1795364298.169743,
+    "ast_hash": "4cd49b30463a864c74637ab03c026b64",
+    "semantic_hash": "4cd49b30463a864c74637ab03c026b64"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/placement/MixinPlacementManagerTask.java": {
+    "mtime": 1795362298.5470755,
+    "seen": 1795364298.170021,
+    "ast_hash": "7539c2d32e0718115388212913cfddf5",
+    "semantic_hash": "7539c2d32e0718115388212913cfddf5"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/placement/MixinPlacementManagerTaskRebuild.java": {
+    "mtime": 1795362298.5499766,
+    "seen": 1795364298.1702862,
+    "ast_hash": "5185919f728c923392c8c68793051694",
+    "semantic_hash": "5185919f728c923392c8c68793051694"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/render/MixinChunkRendererSchematicVbo.java": {
+    "mtime": 1795362298.5550883,
+    "seen": 1795364298.1705394,
+    "ast_hash": "409522d957a01c8209a2afda6fdff56f",
+    "semantic_hash": "409522d957a01c8209a2afda6fdff56f"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/render/MixinOverlayRenderer.java": {
+    "mtime": 1795362298.558622,
+    "seen": 1795364298.170784,
+    "ast_hash": "0130c215e09259e15689e84159282a73",
+    "semantic_hash": "0130c215e09259e15689e84159282a73"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/render/MixinWorldRendererSchematic.java": {
+    "mtime": 1795362298.5606205,
+    "seen": 1795364298.1710362,
+    "ast_hash": "c21a13e7f674c2997dc4e622dd5976c7",
+    "semantic_hash": "c21a13e7f674c2997dc4e622dd5976c7"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/task/MixinTaskScheduler.java": {
+    "mtime": 1795362298.5671568,
+    "seen": 1795364298.1713247,
+    "ast_hash": "b09dc756e6431c886eaae0dcf0bfcc9f",
+    "semantic_hash": "b09dc756e6431c886eaae0dcf0bfcc9f"
+  },
+  "src/main/java/me/arnavpmr/lvc/mixin/verifier/MixinSchematicVerifier.java": {
+    "mtime": 1795362298.572689,
+    "seen": 1795364298.1715853,
+    "ast_hash": "fc4d2d0b37b27ea5544e487add2cfd2c",
+    "semantic_hash": "fc4d2d0b37b27ea5544e487add2cfd2c"
+  },
+  "src/main/java/me/arnavpmr/lvc/model/LvcChunk.java": {
+    "mtime": 1795362298.5772014,
+    "seen": 1795364298.1718495,
+    "ast_hash": "060ebe89cb5ced5dee5b0cc72c0ede5c",
+    "semantic_hash": "060ebe89cb5ced5dee5b0cc72c0ede5c"
+  },
+  "src/main/java/me/arnavpmr/lvc/model/LvcChunkCoordinate.java": {
+    "mtime": 1795362298.5815046,
+    "seen": 1795364298.1720967,
+    "ast_hash": "14b13a4680a3fe8bc542d2ce47cacca3",
+    "semantic_hash": "14b13a4680a3fe8bc542d2ce47cacca3"
+  },
+  "src/main/java/me/arnavpmr/lvc/model/LvcContentFormat.java": {
+    "mtime": 1795362298.584541,
+    "seen": 1795364298.172369,
+    "ast_hash": "2448c4480e4656df1f5208158846357a",
+    "semantic_hash": "2448c4480e4656df1f5208158846357a"
+  },
+  "src/main/java/me/arnavpmr/lvc/model/LvcIntPosition.java": {
+    "mtime": 1795362298.5855286,
+    "seen": 1795364298.1726377,
+    "ast_hash": "92ba7bdad3e51436d2e2b8d4c34b8092",
+    "semantic_hash": "92ba7bdad3e51436d2e2b8d4c34b8092"
+  },
+  "src/main/java/me/arnavpmr/lvc/model/LvcManifest.java": {
+    "mtime": 1795362298.5890832,
+    "seen": 1795364298.1729007,
+    "ast_hash": "93c7ed767bfed11d950307312077908c",
+    "semantic_hash": "93c7ed767bfed11d950307312077908c"
+  },
+  "src/main/java/me/arnavpmr/lvc/model/LvcSitePlacement.java": {
+    "mtime": 1795362298.5920985,
+    "seen": 1795364298.173141,
+    "ast_hash": "47922c85af08c32a29d6eeb97b1fdcdf",
+    "semantic_hash": "47922c85af08c32a29d6eeb97b1fdcdf"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcBlockInspectionPolicy.java": {
+    "mtime": 1795362298.5977163,
+    "seen": 1795364298.173413,
+    "ast_hash": "460b51a0eb527d83c7bbc7cee2c4b587",
+    "semantic_hash": "460b51a0eb527d83c7bbc7cee2c4b587"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlay.java": {
+    "mtime": 1795362298.599732,
+    "seen": 1795364298.1736593,
+    "ast_hash": "ffd90986e32bba8b80be45fe9e7a2a4e",
+    "semantic_hash": "ffd90986e32bba8b80be45fe9e7a2a4e"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlayDescriptor.java": {
+    "mtime": 1795362298.6042614,
+    "seen": 1795364298.1738992,
+    "ast_hash": "4aaf9eaf88c2cfd59590a6ac1b3b9b51",
+    "semantic_hash": "4aaf9eaf88c2cfd59590a6ac1b3b9b51"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlayDescriptorStore.java": {
+    "mtime": 1795362298.6072645,
+    "seen": 1795364298.1741374,
+    "ast_hash": "695e2fd489aa5ba52b5c4db1bab16b71",
+    "semantic_hash": "695e2fd489aa5ba52b5c4db1bab16b71"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlayEntry.java": {
+    "mtime": 1795362298.6103895,
+    "seen": 1795364298.174375,
+    "ast_hash": "291c1d99208d176e06f8bb0476b2d211",
+    "semantic_hash": "291c1d99208d176e06f8bb0476b2d211"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlayRegistry.java": {
+    "mtime": 1795362298.6139789,
+    "seen": 1795364298.1746173,
+    "ast_hash": "670e65541818820d567616f4c64a0ac2",
+    "semantic_hash": "670e65541818820d567616f4c64a0ac2"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlayRevision.java": {
+    "mtime": 1795362298.615988,
+    "seen": 1795364298.1748931,
+    "ast_hash": "dd27ad068ef60f56ba0457d8e651fc33",
+    "semantic_hash": "dd27ad068ef60f56ba0457d8e651fc33"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlayRevisionResolver.java": {
+    "mtime": 1795362298.6195457,
+    "seen": 1795364298.1751573,
+    "ast_hash": "3a2e51212e4ac196730ede9789f19514",
+    "semantic_hash": "3a2e51212e4ac196730ede9789f19514"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlayRevisionTarget.java": {
+    "mtime": 1795362298.6225462,
+    "seen": 1795364298.175432,
+    "ast_hash": "a3d4689b39119a3e20d6af3adece7032",
+    "semantic_hash": "a3d4689b39119a3e20d6af3adece7032"
+  },
+  "src/main/java/me/arnavpmr/lvc/overlay/LvcTrackingOverlayService.java": {
+    "mtime": 1795362298.6255398,
+    "seen": 1795364298.1756783,
+    "ast_hash": "4205ad3ca03832d2ad10c6cf61b3b654",
+    "semantic_hash": "4205ad3ca03832d2ad10c6cf61b3b654"
+  },
+  "src/main/java/me/arnavpmr/lvc/project/LvcProject.java": {
+    "mtime": 1795362298.6322536,
+    "seen": 1795364298.1759188,
+    "ast_hash": "41062329791ea297498c2132d016e8d7",
+    "semantic_hash": "41062329791ea297498c2132d016e8d7"
+  },
+  "src/main/java/me/arnavpmr/lvc/project/LvcProjectCatalog.java": {
+    "mtime": 1795362298.6362507,
+    "seen": 1795364298.176188,
+    "ast_hash": "6457aef00cc8842776a54ada658d38b6",
+    "semantic_hash": "6457aef00cc8842776a54ada658d38b6"
+  },
+  "src/main/java/me/arnavpmr/lvc/project/LvcProjectPaths.java": {
+    "mtime": 1795362298.6413274,
+    "seen": 1795364298.1764336,
+    "ast_hash": "ad410009875545b7fd285ecd3405c13e",
+    "semantic_hash": "ad410009875545b7fd285ecd3405c13e"
+  },
+  "src/main/java/me/arnavpmr/lvc/project/LvcProjectPositions.java": {
+    "mtime": 1795362298.6433551,
+    "seen": 1795364298.1766794,
+    "ast_hash": "d0932ba8dad1b349e28ccd158b80cc74",
+    "semantic_hash": "d0932ba8dad1b349e28ccd158b80cc74"
+  },
+  "src/main/java/me/arnavpmr/lvc/project/LvcProjectSelectionStorage.java": {
+    "mtime": 1795362298.6463554,
+    "seen": 1795364298.176919,
+    "ast_hash": "42eeb8ca9c6afaa2f33a39ba4862dd67",
+    "semantic_hash": "42eeb8ca9c6afaa2f33a39ba4862dd67"
+  },
+  "src/main/java/me/arnavpmr/lvc/project/LvcProjectSummary.java": {
+    "mtime": 1795362298.6492445,
+    "seen": 1795364298.177166,
+    "ast_hash": "88be4d9d055371f7d41d5ef9bedba815",
+    "semantic_hash": "88be4d9d055371f7d41d5ef9bedba815"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcCapturePublishCommitFlow.java": {
+    "mtime": 1795362298.653738,
+    "seen": 1795364298.1774342,
+    "ast_hash": "f13ecffca1415bd8ed012e9021c1b7d2",
+    "semantic_hash": "f13ecffca1415bd8ed012e9021c1b7d2"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcEmptyProjectResult.java": {
+    "mtime": 1795362298.6572504,
+    "seen": 1795364298.1776745,
+    "ast_hash": "f2d1dba3cc9f46eb14d1485669616ebe",
+    "semantic_hash": "f2d1dba3cc9f46eb14d1485669616ebe"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcExportResult.java": {
+    "mtime": 1795362298.661349,
+    "seen": 1795364298.1779315,
+    "ast_hash": "c2af26100fd9d7c951c40d490e4dcd52",
+    "semantic_hash": "c2af26100fd9d7c951c40d490e4dcd52"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcProjectCreationResult.java": {
+    "mtime": 1795362298.6633718,
+    "seen": 1795364298.17819,
+    "ast_hash": "262cc617515654e3f77d13914d257882",
+    "semantic_hash": "262cc617515654e3f77d13914d257882"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcProjectEditorState.java": {
+    "mtime": 1795362298.6663713,
+    "seen": 1795364298.1784465,
+    "ast_hash": "ebdbd4abc50aac768216388e1d9f0192",
+    "semantic_hash": "ebdbd4abc50aac768216388e1d9f0192"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcSemanticCheckoutPreflight.java": {
+    "mtime": 1795362298.6689193,
+    "seen": 1795364298.1788497,
+    "ast_hash": "4f23e5534b3a06c6cbf50fc2020240ba",
+    "semantic_hash": "4f23e5534b3a06c6cbf50fc2020240ba"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcSemanticProjectEditor.java": {
+    "mtime": 1795362298.6719081,
+    "seen": 1795364298.1792998,
+    "ast_hash": "ddbca7d24ada44a9493c1511a0334c69",
+    "semantic_hash": "ddbca7d24ada44a9493c1511a0334c69"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcSemanticProjectOperations.java": {
+    "mtime": 1795362298.6739066,
+    "seen": 1795364298.1797125,
+    "ast_hash": "86d2aebef45d6abf9dd09a88d49678a7",
+    "semantic_hash": "86d2aebef45d6abf9dd09a88d49678a7"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcSemanticScanMismatch.java": {
+    "mtime": 1795362298.6774218,
+    "seen": 1795364298.1801367,
+    "ast_hash": "7921bdb78d7cc10c0ccd7c68b921397a",
+    "semantic_hash": "7921bdb78d7cc10c0ccd7c68b921397a"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcSemanticScanResult.java": {
+    "mtime": 1795362298.681445,
+    "seen": 1795364298.1804862,
+    "ast_hash": "a90d6afb84a99a0916acf88228dbe56e",
+    "semantic_hash": "a90d6afb84a99a0916acf88228dbe56e"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcSemanticSchematicBuilder.java": {
+    "mtime": 1795362298.6852179,
+    "seen": 1795364298.180738,
+    "ast_hash": "5c5c15485a294e1f38dd23bfbabe95f7",
+    "semantic_hash": "5c5c15485a294e1f38dd23bfbabe95f7"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcSemanticWorldApplier.java": {
+    "mtime": 1795362298.689119,
+    "seen": 1795364298.1809902,
+    "ast_hash": "7d962f3ec62df02604c6f9aacc91ad16",
+    "semantic_hash": "7d962f3ec62df02604c6f9aacc91ad16"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcSemanticWorldClearResult.java": {
+    "mtime": 1795362298.6901202,
+    "seen": 1795364298.1812572,
+    "ast_hash": "f5fde06ba345f16bf199cbd54d5c4e5a",
+    "semantic_hash": "f5fde06ba345f16bf199cbd54d5c4e5a"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcTrackedBlockCursor.java": {
+    "mtime": 1795362298.6933963,
+    "seen": 1795364298.1815205,
+    "ast_hash": "7836e4b52d29f266a52a928258489c7a",
+    "semantic_hash": "7836e4b52d29f266a52a928258489c7a"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcTrackedBlockEntityPayload.java": {
+    "mtime": 1795362298.7017488,
+    "seen": 1795364298.181769,
+    "ast_hash": "7b2253dbc415896c9958092ee3ca3f78",
+    "semantic_hash": "7b2253dbc415896c9958092ee3ca3f78"
+  },
+  "src/main/java/me/arnavpmr/lvc/semantic/LvcUpdateAreasResult.java": {
+    "mtime": 1795362298.7055268,
+    "seen": 1795364298.1820643,
+    "ast_hash": "9ed04fb1d95f5b44c83825256fdb5b8e",
+    "semantic_hash": "9ed04fb1d95f5b44c83825256fdb5b8e"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcAtomicFiles.java": {
+    "mtime": 1795362298.7115703,
+    "seen": 1795364298.1823535,
+    "ast_hash": "917d805f93d842bc3073742152d0c48d",
+    "semantic_hash": "917d805f93d842bc3073742152d0c48d"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcBinaryIO.java": {
+    "mtime": 1795362298.715018,
+    "seen": 1795364298.1826205,
+    "ast_hash": "8bc04f002892b8facfcc91ac40919ffc",
+    "semantic_hash": "8bc04f002892b8facfcc91ac40919ffc"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcCanonicalNbt.java": {
+    "mtime": 1795362298.7178962,
+    "seen": 1795364298.1831014,
+    "ast_hash": "bff2b8c31e9ae25091cdae86a118d3a7",
+    "semantic_hash": "bff2b8c31e9ae25091cdae86a118d3a7"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcChunkCodec.java": {
+    "mtime": 1795362298.7210724,
+    "seen": 1795364298.1833768,
+    "ast_hash": "35ffa5f30e7df280de2cbfeb2b60ded9",
+    "semantic_hash": "35ffa5f30e7df280de2cbfeb2b60ded9"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcChunkStagingStore.java": {
+    "mtime": 1795362298.7236161,
+    "seen": 1795364298.1836317,
+    "ast_hash": "91c1139b6cb418e634ce3e55c296611e",
+    "semantic_hash": "91c1139b6cb418e634ce3e55c296611e"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcChunkStore.java": {
+    "mtime": 1795362298.7256162,
+    "seen": 1795364298.1839411,
+    "ast_hash": "296f0eff137a4f89c73622b687ceda7d",
+    "semantic_hash": "296f0eff137a4f89c73622b687ceda7d"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcHashIndexCodec.java": {
+    "mtime": 1795362298.7290914,
+    "seen": 1795364298.1842,
+    "ast_hash": "33da1d93063150145f3d46e4705c112e",
+    "semantic_hash": "33da1d93063150145f3d46e4705c112e"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcManifestJsonCodec.java": {
+    "mtime": 1795362298.732647,
+    "seen": 1795364298.1844592,
+    "ast_hash": "c1d40ee3d6a1362e44037272b238e1f9",
+    "semantic_hash": "c1d40ee3d6a1362e44037272b238e1f9"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcRepository.java": {
+    "mtime": 1795362298.7356474,
+    "seen": 1795364298.1847174,
+    "ast_hash": "f641f470842f3ae574edeca1ac3198c2",
+    "semantic_hash": "f641f470842f3ae574edeca1ac3198c2"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcSemanticObjectPruner.java": {
+    "mtime": 1795362298.737711,
+    "seen": 1795364298.1849592,
+    "ast_hash": "f2cf1b51b5d94703a35d5302b2af1f15",
+    "semantic_hash": "f2cf1b51b5d94703a35d5302b2af1f15"
+  },
+  "src/main/java/me/arnavpmr/lvc/storage/LvcSemanticRepository.java": {
+    "mtime": 1795362298.7412517,
+    "seen": 1795364298.185205,
+    "ast_hash": "2c12cac95a74ddf91c5bfa0c346829eb",
+    "semantic_hash": "2c12cac95a74ddf91c5bfa0c346829eb"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcAuthoritativeClientSyncTask.java": {
+    "mtime": 1795362298.7451391,
+    "seen": 1795364298.1854575,
+    "ast_hash": "d68835b95ccef46d51e78ddaad779441",
+    "semantic_hash": "d68835b95ccef46d51e78ddaad779441"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcAuthoritativeScanSync.java": {
+    "mtime": 1795362298.749305,
+    "seen": 1795364298.1857455,
+    "ast_hash": "bc4322c7b04966dbc6384b655c6beca2",
+    "semantic_hash": "bc4322c7b04966dbc6384b655c6beca2"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcChunkedTaskBase.java": {
+    "mtime": 1795362298.7543092,
+    "seen": 1795364298.1860619,
+    "ast_hash": "97a6eabcf6aa20013a05ccac3bd7a8d1",
+    "semantic_hash": "97a6eabcf6aa20013a05ccac3bd7a8d1"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcClientServerStaleScanTask.java": {
+    "mtime": 1795362298.7563124,
+    "seen": 1795364298.1863604,
+    "ast_hash": "dff56fc81a13032acfc17f81ac5f3fac",
+    "semantic_hash": "dff56fc81a13032acfc17f81ac5f3fac"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcCommandPasteConfigScope.java": {
+    "mtime": 1795362298.7598443,
+    "seen": 1795364298.1866565,
+    "ast_hash": "bc2481e30ba750ff034233f7c66814b6",
+    "semantic_hash": "bc2481e30ba750ff034233f7c66814b6"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcCommitChunkCache.java": {
+    "mtime": 1795362298.7624238,
+    "seen": 1795364298.1874337,
+    "ast_hash": "6a9abf777c33dee5cbb73b29f64174cd",
+    "semantic_hash": "6a9abf777c33dee5cbb73b29f64174cd"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcOperationHandle.java": {
+    "mtime": 1795362298.765476,
+    "seen": 1795364298.18768,
+    "ast_hash": "05e7e68e5961ed339e9e278f5e1b9e91",
+    "semantic_hash": "05e7e68e5961ed339e9e278f5e1b9e91"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcOperationJournal.java": {
+    "mtime": 1795362298.7710736,
+    "seen": 1795364298.1879342,
+    "ast_hash": "7c795f17fad2d02c412e5f6d54ccba5e",
+    "semantic_hash": "7c795f17fad2d02c412e5f6d54ccba5e"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcRefreshMarker.java": {
+    "mtime": 1795362298.774615,
+    "seen": 1795364298.1881838,
+    "ast_hash": "624e0c7c6afd2045599bef433555a7f0",
+    "semantic_hash": "624e0c7c6afd2045599bef433555a7f0"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcRemoteApplyRequest.java": {
+    "mtime": 1795362298.7771316,
+    "seen": 1795364298.1884346,
+    "ast_hash": "89219e028f7603c7c45ef6f8b10250b2",
+    "semantic_hash": "89219e028f7603c7c45ef6f8b10250b2"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcRemoteServerApplyTask.java": {
+    "mtime": 1795362298.7817006,
+    "seen": 1795364298.188708,
+    "ast_hash": "05c8657805ac393ebbafc2c8b0c2c900",
+    "semantic_hash": "05c8657805ac393ebbafc2c8b0c2c900"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcRemoteSparseTargetPlanner.java": {
+    "mtime": 1795362298.7862775,
+    "seen": 1795364298.1889505,
+    "ast_hash": "7b3098faad09cd207c8148a2f23e3509",
+    "semantic_hash": "7b3098faad09cd207c8148a2f23e3509"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticCheckoutTask.java": {
+    "mtime": 1795362298.790833,
+    "seen": 1795364298.1891892,
+    "ast_hash": "5ce55fc38fd2e1ed1ee4d9ba51da0e51",
+    "semantic_hash": "5ce55fc38fd2e1ed1ee4d9ba51da0e51"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticClearTask.java": {
+    "mtime": 1795362298.7943685,
+    "seen": 1795364298.1894326,
+    "ast_hash": "68d9d342996bd36f96eb235a474d32b9",
+    "semantic_hash": "68d9d342996bd36f96eb235a474d32b9"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticCommitTask.java": {
+    "mtime": 1795362298.7978923,
+    "seen": 1795364298.1898675,
+    "ast_hash": "4b79f864588609e1599e6f563eaf1efa",
+    "semantic_hash": "4b79f864588609e1599e6f563eaf1efa"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticDiscardTask.java": {
+    "mtime": 1795362298.8031332,
+    "seen": 1795364298.1902788,
+    "ast_hash": "dc68e6187f5f0c863f45e37c05b82201",
+    "semantic_hash": "dc68e6187f5f0c863f45e37c05b82201"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticExportTask.java": {
+    "mtime": 1795362298.8061347,
+    "seen": 1795364298.1905496,
+    "ast_hash": "b29318d05e23b0cec5cec8b62274ef12",
+    "semantic_hash": "b29318d05e23b0cec5cec8b62274ef12"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticInitProjectTask.java": {
+    "mtime": 1795362298.8102908,
+    "seen": 1795364298.1908007,
+    "ast_hash": "b08de3a65ca1c64d448f989a89791595",
+    "semantic_hash": "b08de3a65ca1c64d448f989a89791595"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticOverlayTask.java": {
+    "mtime": 1795362298.8158443,
+    "seen": 1795364298.1910558,
+    "ast_hash": "7684ec458eb802d2a4a3462304e36536",
+    "semantic_hash": "7684ec458eb802d2a4a3462304e36536"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticRestoreEngine.java": {
+    "mtime": 1795362298.8203945,
+    "seen": 1795364298.1913087,
+    "ast_hash": "a1545fe5e46676658e9555ef25040ec7",
+    "semantic_hash": "a1545fe5e46676658e9555ef25040ec7"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticScanMismatchSampler.java": {
+    "mtime": 1795362298.82294,
+    "seen": 1795364298.1918273,
+    "ast_hash": "c38ca277e1e1c22ee5eb9315b75182a0",
+    "semantic_hash": "c38ca277e1e1c22ee5eb9315b75182a0"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticScanTask.java": {
+    "mtime": 1795362298.8270254,
+    "seen": 1795364298.1921306,
+    "ast_hash": "4c0cc45d5ee5070e303f7cb8debecf61",
+    "semantic_hash": "4c0cc45d5ee5070e303f7cb8debecf61"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSemanticTaskContext.java": {
+    "mtime": 1795362298.830061,
+    "seen": 1795364298.1923902,
+    "ast_hash": "384a3706f3e0bae7170e2470aaece71f",
+    "semantic_hash": "384a3706f3e0bae7170e2470aaece71f"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcServerClientSyncPlanTask.java": {
+    "mtime": 1795362298.8330998,
+    "seen": 1795364298.1926625,
+    "ast_hash": "e87b8eb93c58012437010570f0eed708",
+    "semantic_hash": "e87b8eb93c58012437010570f0eed708"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcServuxBulkRequestPlanner.java": {
+    "mtime": 1795362298.8394873,
+    "seen": 1795364298.192938,
+    "ast_hash": "613abf86af75e4741c761efe47c61717",
+    "semantic_hash": "613abf86af75e4741c761efe47c61717"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcSparseCommandPasteTask.java": {
+    "mtime": 1795362298.8438172,
+    "seen": 1795364298.1932063,
+    "ast_hash": "c94614fdc0ac797408dd35708f544d6f",
+    "semantic_hash": "c94614fdc0ac797408dd35708f544d6f"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcTaskBase.java": {
+    "mtime": 1795362298.848361,
+    "seen": 1795364298.1934855,
+    "ast_hash": "8de885d63ef8fdaad41154b18c219362",
+    "semantic_hash": "8de885d63ef8fdaad41154b18c219362"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcTaskCallbacks.java": {
+    "mtime": 1795362298.8529212,
+    "seen": 1795364298.1937594,
+    "ast_hash": "86c942d4c93bd42ab59da7692276db55",
+    "semantic_hash": "86c942d4c93bd42ab59da7692276db55"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcTaskEpoch.java": {
+    "mtime": 1795362298.8549254,
+    "seen": 1795364298.194103,
+    "ast_hash": "7e9a60f4f9eb9f17deada99df870e727",
+    "semantic_hash": "7e9a60f4f9eb9f17deada99df870e727"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcTaskRegistry.java": {
+    "mtime": 1795362298.8578823,
+    "seen": 1795364298.194874,
+    "ast_hash": "548f5ed6ba362e7fbb5419fecfe94b65",
+    "semantic_hash": "548f5ed6ba362e7fbb5419fecfe94b65"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcTaskScheduling.java": {
+    "mtime": 1795362298.8613527,
+    "seen": 1795364298.1952727,
+    "ast_hash": "2e344a75571a4668c039abf1e45bbde2",
+    "semantic_hash": "2e344a75571a4668c039abf1e45bbde2"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcTickFreezeScope.java": {
+    "mtime": 1795362298.8658202,
+    "seen": 1795364298.195531,
+    "ast_hash": "08f4c720a6955c9e25034e1059c29661",
+    "semantic_hash": "08f4c720a6955c9e25034e1059c29661"
+  },
+  "src/main/java/me/arnavpmr/lvc/task/LvcWorldTask.java": {
+    "mtime": 1795362298.8702638,
+    "seen": 1795364298.1957657,
+    "ast_hash": "4a79781d42960aedc7265e3d6c8822ad",
+    "semantic_hash": "4a79781d42960aedc7265e3d6c8822ad"
+  },
+  "src/main/java/me/arnavpmr/lvc/util/LvcEntityNbt.java": {
+    "mtime": 1795362298.877261,
+    "seen": 1795364298.196011,
+    "ast_hash": "1887d756d1d0055b825b3d87b27df4ce",
+    "semantic_hash": "1887d756d1d0055b825b3d87b27df4ce"
+  },
+  "src/main/java/me/arnavpmr/lvc/util/LvcGuiTextFields.java": {
+    "mtime": 1795362298.8803587,
+    "seen": 1795364298.1963239,
+    "ast_hash": "d9b055a544c25aea6dc194a28923406e",
+    "semantic_hash": "d9b055a544c25aea6dc194a28923406e"
+  },
+  "src/main/java/me/arnavpmr/lvc/util/LvcLitematicExportFiles.java": {
+    "mtime": 1795362298.8851466,
+    "seen": 1795364298.1966083,
+    "ast_hash": "36f9437d92d9f954f5201976f37565c0",
+    "semantic_hash": "36f9437d92d9f954f5201976f37565c0"
+  },
+  "src/main/java/me/arnavpmr/lvc/util/LvcLootTablePreview.java": {
+    "mtime": 1795362298.888693,
+    "seen": 1795364298.1968653,
+    "ast_hash": "a229e1324949561b0bf27eceee97a338",
+    "semantic_hash": "a229e1324949561b0bf27eceee97a338"
+  },
+  "src/main/java/me/arnavpmr/lvc/world/LvcWorldAccess.java": {
+    "mtime": 1795362298.8973851,
+    "seen": 1795364298.1971583,
+    "ast_hash": "579a4a924764a66b7933081a56e50443",
+    "semantic_hash": "579a4a924764a66b7933081a56e50443"
+  },
+  "src/main/java/me/arnavpmr/lvc/world/LvcWorldBackend.java": {
+    "mtime": 1795362298.9016168,
+    "seen": 1795364298.1974711,
+    "ast_hash": "32b8164c4ab0459284662dece875523a",
+    "semantic_hash": "32b8164c4ab0459284662dece875523a"
+  },
+  "src/main/java/org/almond/minecraftgit/MinecraftGit.java": {
+    "mtime": 1795360621.5673585,
+    "seen": 1795364298.1977158,
+    "ast_hash": "5dc08cfb918e2a64bf2e2bef240874d1",
+    "semantic_hash": "5dc08cfb918e2a64bf2e2bef240874d1"
+  },
+  "src/main/java/org/almond/minecraftgit/backup/BackupException.java": {
+    "mtime": 1795360621.5843785,
+    "seen": 1795364298.1979535,
+    "ast_hash": "77143ba918d0acb3c92f189fafa4a203",
+    "semantic_hash": "77143ba918d0acb3c92f189fafa4a203"
+  },
+  "src/main/java/org/almond/minecraftgit/backup/BackupService.java": {
+    "mtime": 1795360621.5918872,
+    "seen": 1795364298.1981888,
+    "ast_hash": "7ae2e2e5d0698457bc839ad1be521a64",
+    "semantic_hash": "7ae2e2e5d0698457bc839ad1be521a64"
+  },
+  "src/main/java/org/almond/minecraftgit/commit/CommitException.java": {
+    "mtime": 1795360621.6054108,
+    "seen": 1795364298.1984155,
+    "ast_hash": "61e38c6ed9d2a44656d1390dd042c0a0",
+    "semantic_hash": "61e38c6ed9d2a44656d1390dd042c0a0"
+  },
+  "src/main/java/org/almond/minecraftgit/commit/CommitRequest.java": {
+    "mtime": 1795360621.6204307,
+    "seen": 1795364298.198669,
+    "ast_hash": "fc6e13e226e4ea5ab1eaa934e8f2297d",
+    "semantic_hash": "fc6e13e226e4ea5ab1eaa934e8f2297d"
+  },
+  "src/main/java/org/almond/minecraftgit/commit/CommitResult.java": {
+    "mtime": 1795360621.6334555,
+    "seen": 1795364298.1989074,
+    "ast_hash": "f283b10834431bb0480f2c27e5ed70b4",
+    "semantic_hash": "f283b10834431bb0480f2c27e5ed70b4"
+  },
+  "src/main/java/org/almond/minecraftgit/commit/CommitService.java": {
+    "mtime": 1795360621.6404595,
+    "seen": 1795364298.1991456,
+    "ast_hash": "23d6cf53b44095a6b7f469f5cd0338c1",
+    "semantic_hash": "23d6cf53b44095a6b7f469f5cd0338c1"
+  },
+  "src/main/java/org/almond/minecraftgit/config/ModConfig.java": {
+    "mtime": 1795360621.6489775,
+    "seen": 1795364298.1993735,
+    "ast_hash": "c837835ccb64c12dcfac594051b8d38d",
+    "semantic_hash": "c837835ccb64c12dcfac594051b8d38d"
+  },
+  "src/main/java/org/almond/minecraftgit/debug/DebugLogger.java": {
+    "mtime": 1795360621.657169,
+    "seen": 1795364298.1996028,
+    "ast_hash": "fec9b971a16b0acf7013927d6e3af563",
+    "semantic_hash": "fec9b971a16b0acf7013927d6e3af563"
+  },
+  "src/main/java/org/almond/minecraftgit/model/BlockPos.java": {
+    "mtime": 1795360621.6717846,
+    "seen": 1795364298.1998408,
+    "ast_hash": "69518a3dd1edcbc5b05fe913f700753e",
+    "semantic_hash": "69518a3dd1edcbc5b05fe913f700753e"
+  },
+  "src/main/java/org/almond/minecraftgit/model/BlockSnapshot.java": {
+    "mtime": 1795360621.6798365,
+    "seen": 1795364298.2000659,
+    "ast_hash": "2464fa03cb13802b10167ef2c0c27069",
+    "semantic_hash": "2464fa03cb13802b10167ef2c0c27069"
+  },
+  "src/main/java/org/almond/minecraftgit/model/BuildDiff.java": {
+    "mtime": 1795360621.687327,
+    "seen": 1795364298.2002957,
+    "ast_hash": "956e4a933999180369020554a1ec9eff",
+    "semantic_hash": "956e4a933999180369020554a1ec9eff"
+  },
+  "src/main/java/org/almond/minecraftgit/model/Cuboid.java": {
+    "mtime": 1795360621.6958845,
+    "seen": 1795364298.2005556,
+    "ast_hash": "d908178a9c4e758a3c6d1f7b952f5861",
+    "semantic_hash": "d908178a9c4e758a3c6d1f7b952f5861"
+  },
+  "src/main/java/org/almond/minecraftgit/model/EntitySnapshot.java": {
+    "mtime": 1795360621.7073953,
+    "seen": 1795364298.200795,
+    "ast_hash": "ff22ca8131e9a7f364b55b845a2711c0",
+    "semantic_hash": "ff22ca8131e9a7f364b55b845a2711c0"
+  },
+  "src/main/java/org/almond/minecraftgit/model/Selection.java": {
+    "mtime": 1795360621.7174942,
+    "seen": 1795364298.2010243,
+    "ast_hash": "5929a1e4c1ea6896dffbe79a21c300f5",
+    "semantic_hash": "5929a1e4c1ea6896dffbe79a21c300f5"
+  },
+  "src/main/java/org/almond/minecraftgit/model/Snapshot.java": {
+    "mtime": 1795360621.7260098,
+    "seen": 1795364298.201253,
+    "ast_hash": "2e76278da52017b60431f2adbf0a1220",
+    "semantic_hash": "2e76278da52017b60431f2adbf0a1220"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/CommitInfo.java": {
+    "mtime": 1795360621.7395232,
+    "seen": 1795364298.2014868,
+    "ast_hash": "aa408a386972cd92694eabf1ffd818e5",
+    "semantic_hash": "aa408a386972cd92694eabf1ffd818e5"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/CommitMeta.java": {
+    "mtime": 1795360621.7480395,
+    "seen": 1795364298.2017176,
+    "ast_hash": "bca1ee7c8678e38773e80357323335a4",
+    "semantic_hash": "bca1ee7c8678e38773e80357323335a4"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/JGitProgressMonitor.java": {
+    "mtime": 1795360621.7557454,
+    "seen": 1795364298.201941,
+    "ast_hash": "265a12e64e18af93f9deabeaba4fdd95",
+    "semantic_hash": "265a12e64e18af93f9deabeaba4fdd95"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/PullPlan.java": {
+    "mtime": 1795360621.7683098,
+    "seen": 1795364298.2021887,
+    "ast_hash": "8b3d576bb7517c20eba4753a12ec8cf7",
+    "semantic_hash": "8b3d576bb7517c20eba4753a12ec8cf7"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RemoteInfo.java": {
+    "mtime": 1795360621.781881,
+    "seen": 1795364298.2024148,
+    "ast_hash": "ab2c98fc0d57160c6c23a1ebbdbbd832",
+    "semantic_hash": "ab2c98fc0d57160c6c23a1ebbdbbd832"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RepoException.java": {
+    "mtime": 1795360621.793532,
+    "seen": 1795364298.2026596,
+    "ast_hash": "8b81708c9fb19199f8128f5615e0fc6a",
+    "semantic_hash": "8b81708c9fb19199f8128f5615e0fc6a"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RepoInfo.java": {
+    "mtime": 1795360621.8070505,
+    "seen": 1795364298.202899,
+    "ast_hash": "71b205ca367d6fcf14592af3ecdaaad1",
+    "semantic_hash": "71b205ca367d6fcf14592af3ecdaaad1"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RepoLocator.java": {
+    "mtime": 1795360621.819067,
+    "seen": 1795364298.2031238,
+    "ast_hash": "79c47fe07b0fc5b08a8080375a649337",
+    "semantic_hash": "79c47fe07b0fc5b08a8080375a649337"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RepoManager.java": {
+    "mtime": 1795360621.8272655,
+    "seen": 1795364298.2033472,
+    "ast_hash": "84a0ae7236238490bbea23ff2d5ba57a",
+    "semantic_hash": "84a0ae7236238490bbea23ff2d5ba57a"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RepoMetadata.java": {
+    "mtime": 1795360621.8347828,
+    "seen": 1795364298.2035685,
+    "ast_hash": "502885a9fea5fcc238dc05a9cc7d79d5",
+    "semantic_hash": "502885a9fea5fcc238dc05a9cc7d79d5"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RepoMetadataStore.java": {
+    "mtime": 1795360621.8423665,
+    "seen": 1795364298.2037883,
+    "ast_hash": "955de945b3adabf303d071f1ef62482a",
+    "semantic_hash": "955de945b3adabf303d071f1ef62482a"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RepoOptions.java": {
+    "mtime": 1795360621.8579452,
+    "seen": 1795364298.2040117,
+    "ast_hash": "8dd05db1aad5ec489129f02972e02a89",
+    "semantic_hash": "8dd05db1aad5ec489129f02972e02a89"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RepoProgress.java": {
+    "mtime": 1795360621.87049,
+    "seen": 1795364298.2042317,
+    "ast_hash": "7d1c87030fb09c90e9ade583cec74b15",
+    "semantic_hash": "7d1c87030fb09c90e9ade583cec74b15"
+  },
+  "src/main/java/org/almond/minecraftgit/repo/RepoService.java": {
+    "mtime": 1795360621.8820071,
+    "seen": 1795364298.2044513,
+    "ast_hash": "f8e22795f09d75a1abb689763b80e1b9",
+    "semantic_hash": "f8e22795f09d75a1abb689763b80e1b9"
+  },
+  "src/main/java/org/almond/minecraftgit/selection/SelectionException.java": {
+    "mtime": 1795360621.8939054,
+    "seen": 1795364298.204701,
+    "ast_hash": "f90774f7880ee5862c8ca16f1cd39ce2",
+    "semantic_hash": "f90774f7880ee5862c8ca16f1cd39ce2"
+  },
+  "src/main/java/org/almond/minecraftgit/selection/SelectionMetadataStore.java": {
+    "mtime": 1795360621.8999102,
+    "seen": 1795364298.2049391,
+    "ast_hash": "6b6f38b41fd026751792bff2c1c12d87",
+    "semantic_hash": "6b6f38b41fd026751792bff2c1c12d87"
+  },
+  "src/main/java/org/almond/minecraftgit/selection/SelectionService.java": {
+    "mtime": 1795360621.9054244,
+    "seen": 1795364298.2051675,
+    "ast_hash": "6322447f8da24c89afa69564182ee855",
+    "semantic_hash": "6322447f8da24c89afa69564182ee855"
+  },
+  "src/main/java/org/almond/minecraftgit/serialization/BlockEntityCodec.java": {
+    "mtime": 1795360621.9119282,
+    "seen": 1795364298.205406,
+    "ast_hash": "0af0b9912c3ee07662f698d02ed0d1f5",
+    "semantic_hash": "0af0b9912c3ee07662f698d02ed0d1f5"
+  },
+  "src/main/java/org/almond/minecraftgit/serialization/BlockStateCodec.java": {
+    "mtime": 1795360621.9174414,
+    "seen": 1795364298.2056355,
+    "ast_hash": "2ebe520f32e9b9be3dc41f52dcd4cdc1",
+    "semantic_hash": "2ebe520f32e9b9be3dc41f52dcd4cdc1"
+  },
+  "src/main/java/org/almond/minecraftgit/serialization/CsvLine.java": {
+    "mtime": 1795360621.9239502,
+    "seen": 1795364298.205874,
+    "ast_hash": "fc3a2ef962731c9091e13d3110a060b9",
+    "semantic_hash": "fc3a2ef962731c9091e13d3110a060b9"
+  },
+  "src/main/java/org/almond/minecraftgit/serialization/EntityCodec.java": {
+    "mtime": 1795360621.9289694,
+    "seen": 1795364298.2061067,
+    "ast_hash": "e2282e74e89d25c6d0c7e197ba9dee4b",
+    "semantic_hash": "e2282e74e89d25c6d0c7e197ba9dee4b"
+  },
+  "src/main/java/org/almond/minecraftgit/serialization/Quadrant.java": {
+    "mtime": 1795360621.934516,
+    "seen": 1795364298.2063305,
+    "ast_hash": "1a3ab84e7592d9df719dcee43413a9b3",
+    "semantic_hash": "1a3ab84e7592d9df719dcee43413a9b3"
+  },
+  "src/main/java/org/almond/minecraftgit/serialization/QuadrantCsvReader.java": {
+    "mtime": 1795360621.9420195,
+    "seen": 1795364298.2065735,
+    "ast_hash": "57b4b619e35bba276069705255b3a3b0",
+    "semantic_hash": "57b4b619e35bba276069705255b3a3b0"
+  },
+  "src/main/java/org/almond/minecraftgit/serialization/QuadrantCsvWriter.java": {
+    "mtime": 1795360621.9480307,
+    "seen": 1795364298.206809,
+    "ast_hash": "f181b368d99c56a85edbc9d5630e2ce4",
+    "semantic_hash": "f181b368d99c56a85edbc9d5630e2ce4"
+  },
+  "src/main/java/org/almond/minecraftgit/serialization/SerializationException.java": {
+    "mtime": 1795360621.9605427,
+    "seen": 1795364298.2070346,
+    "ast_hash": "3d220f3c077a63f3592e6429f6e07308",
+    "semantic_hash": "3d220f3c077a63f3592e6429f6e07308"
+  },
+  "src/main/java/org/almond/minecraftgit/serialization/SnapshotCell.java": {
+    "mtime": 1795360621.9660592,
+    "seen": 1795364298.207263,
+    "ast_hash": "7211186c9927447312d25c1b5067d77b",
+    "semantic_hash": "7211186c9927447312d25c1b5067d77b"
+  },
+  "src/main/java/org/almond/minecraftgit/staging/SnapshotStore.java": {
+    "mtime": 1795360621.9735887,
+    "seen": 1795364298.2074878,
+    "ast_hash": "f2081d02d562e511e238523dd6e3ed84",
+    "semantic_hash": "f2081d02d562e511e238523dd6e3ed84"
+  },
+  "src/main/java/org/almond/minecraftgit/staging/StagedSelection.java": {
+    "mtime": 1795360621.986107,
+    "seen": 1795364298.2077131,
+    "ast_hash": "9e30ea1ea7f293f041d0d886e7d4f04e",
+    "semantic_hash": "9e30ea1ea7f293f041d0d886e7d4f04e"
+  },
+  "src/main/java/org/almond/minecraftgit/staging/StagingException.java": {
+    "mtime": 1795360621.9986377,
+    "seen": 1795364298.2079394,
+    "ast_hash": "efdf92eff77badc471395048bd506f2c",
+    "semantic_hash": "efdf92eff77badc471395048bd506f2c"
+  },
+  "src/main/java/org/almond/minecraftgit/staging/StagingService.java": {
+    "mtime": 1795360622.006175,
+    "seen": 1795364298.208188,
+    "ast_hash": "1997c061370b70efd9a3321f79fc8d1f",
+    "semantic_hash": "1997c061370b70efd9a3321f79fc8d1f"
+  },
+  "src/main/java/org/almond/minecraftgit/status/StatusService.java": {
+    "mtime": 1795360622.0151868,
+    "seen": 1795364298.2084208,
+    "ast_hash": "d81c11d9f08fc9164dc6645cf06b5e57",
+    "semantic_hash": "d81c11d9f08fc9164dc6645cf06b5e57"
+  },
+  "src/main/java/org/almond/minecraftgit/sync/PullException.java": {
+    "mtime": 1795360622.026757,
+    "seen": 1795364298.2086806,
+    "ast_hash": "237be402e7d29543df7d3dd73cb6345a",
+    "semantic_hash": "237be402e7d29543df7d3dd73cb6345a"
+  },
+  "src/main/java/org/almond/minecraftgit/sync/PullService.java": {
+    "mtime": 1795360622.0352502,
+    "seen": 1795364298.2089128,
+    "ast_hash": "2a331ea5f19b0a5a2ca2959dc630d6ed",
+    "semantic_hash": "2a331ea5f19b0a5a2ca2959dc630d6ed"
+  },
+  "src/main/java/org/almond/minecraftgit/util/Names.java": {
+    "mtime": 1795360622.0402522,
+    "seen": 1795364298.2091382,
+    "ast_hash": "ea119554dc0bb40981ae4da57f3f0399",
+    "semantic_hash": "ea119554dc0bb40981ae4da57f3f0399"
+  },
+  "src/main/java/org/almond/minecraftgit/util/UserFacingException.java": {
+    "mtime": 1795360622.051783,
+    "seen": 1795364298.2093732,
+    "ast_hash": "8eae28d55a67d9d2fd49397579f4b98b",
+    "semantic_hash": "8eae28d55a67d9d2fd49397579f4b98b"
+  },
+  "src/main/java/org/almond/minecraftgit/world/ApplyException.java": {
+    "mtime": 1795360622.06328,
+    "seen": 1795364298.209605,
+    "ast_hash": "e3921d6131b4e3c26e11fe619fe43918",
+    "semantic_hash": "e3921d6131b4e3c26e11fe619fe43918"
+  },
+  "src/main/java/org/almond/minecraftgit/world/ApplyPlan.java": {
+    "mtime": 1795360622.0702865,
+    "seen": 1795364298.2098303,
+    "ast_hash": "9c872e0e001f6b4f1dd6d96461e10336",
+    "semantic_hash": "9c872e0e001f6b4f1dd6d96461e10336"
+  },
+  "src/main/java/org/almond/minecraftgit/world/ApplyResult.java": {
+    "mtime": 1795360622.082857,
+    "seen": 1795364298.2100613,
+    "ast_hash": "d02c21bf812098f321fc188b9db8c651",
+    "semantic_hash": "d02c21bf812098f321fc188b9db8c651"
+  },
+  "src/main/java/org/almond/minecraftgit/world/CaptureResult.java": {
+    "mtime": 1795360622.0943663,
+    "seen": 1795364298.210886,
+    "ast_hash": "a0da2bec40a3e1782a7018c510132401",
+    "semantic_hash": "a0da2bec40a3e1782a7018c510132401"
+  },
+  "src/main/java/org/almond/minecraftgit/world/SnapshotService.java": {
+    "mtime": 1795360622.1018696,
+    "seen": 1795364298.2111845,
+    "ast_hash": "85a5870ff9273e38187278ba4f2d7cf5",
+    "semantic_hash": "85a5870ff9273e38187278ba4f2d7cf5"
+  },
+  "src/main/resources/assets/gitmatica/lang/en_us.json": {
+    "mtime": 1795362298.9221153,
+    "seen": 1795364298.2114222,
+    "ast_hash": "05a03c9800b49d0a146ebaff20d77877",
+    "semantic_hash": "05a03c9800b49d0a146ebaff20d77877",
+    "ast_empty": true
+  },
+  "src/main/resources/assets/gitmatica/lang/zh_cn.json": {
+    "mtime": 1795362298.927031,
+    "seen": 1795364298.2114277,
+    "ast_hash": "48df2495e9c28015fdec465286002e68",
+    "semantic_hash": "48df2495e9c28015fdec465286002e68",
+    "ast_empty": true
+  },
+  "src/main/resources/assets/gitmatica/lang/zh_tw.json": {
+    "mtime": 1795362298.9308238,
+    "seen": 1795364298.211431,
+    "ast_hash": "4035c54f229e0552a0a3435ab5a7d696",
+    "semantic_hash": "4035c54f229e0552a0a3435ab5a7d696",
+    "ast_empty": true
+  },
+  "src/main/resources/fabric.mod.json": {
+    "mtime": 1795362872.2435808,
+    "seen": 1795364298.2114336,
+    "ast_hash": "1f9a5fe1525e271a2f90f320c475a3f5",
+    "semantic_hash": "1f9a5fe1525e271a2f90f320c475a3f5",
+    "ast_empty": true
+  },
+  "src/main/resources/gitmatica.mixins.json": {
+    "mtime": 1795362299.0055676,
+    "seen": 1795364298.2114365,
+    "ast_hash": "4c225b0d9dc067e6671c095a5d87f769",
+    "semantic_hash": "4c225b0d9dc067e6671c095a5d87f769",
+    "ast_empty": true
+  },
+  "src/test/java/org/almond/minecraftgit/backup/BackupServiceTest.java": {
+    "mtime": 1795360622.1234095,
+    "seen": 1795364298.2114391,
+    "ast_hash": "996b4fe9699c9b46aa0783b460886d97",
+    "semantic_hash": "996b4fe9699c9b46aa0783b460886d97"
+  },
+  "src/test/java/org/almond/minecraftgit/commit/CommitServiceTest.java": {
+    "mtime": 1795360622.1284256,
+    "seen": 1795364298.211676,
+    "ast_hash": "1df4d834b260fea132f5cac144cf9dbf",
+    "semantic_hash": "1df4d834b260fea132f5cac144cf9dbf"
+  },
+  "src/test/java/org/almond/minecraftgit/model/BuildDiffTest.java": {
+    "mtime": 1795360622.1359735,
+    "seen": 1795364298.211964,
+    "ast_hash": "26fcdc77430c325790b2fe86a6218887",
+    "semantic_hash": "26fcdc77430c325790b2fe86a6218887"
+  },
+  "src/test/java/org/almond/minecraftgit/model/CuboidTest.java": {
+    "mtime": 1795360622.1409783,
+    "seen": 1795364298.212215,
+    "ast_hash": "e064588ae16aed3b0b6597db7aa096bc",
+    "semantic_hash": "e064588ae16aed3b0b6597db7aa096bc"
+  },
+  "src/test/java/org/almond/minecraftgit/model/SelectionTest.java": {
+    "mtime": 1795360622.1521275,
+    "seen": 1795364298.212528,
+    "ast_hash": "29842be8b4a0d6c20f8ebb137354006b",
+    "semantic_hash": "29842be8b4a0d6c20f8ebb137354006b"
+  },
+  "src/test/java/org/almond/minecraftgit/repo/CommitMetaTest.java": {
+    "mtime": 1795360622.1651666,
+    "seen": 1795364298.2128477,
+    "ast_hash": "e02e400dbf3cea1a0d543818131ef6bf",
+    "semantic_hash": "e02e400dbf3cea1a0d543818131ef6bf"
+  },
+  "src/test/java/org/almond/minecraftgit/repo/RepoServiceTest.java": {
+    "mtime": 1795360622.1711657,
+    "seen": 1795364298.2131093,
+    "ast_hash": "a04b548994f6e85ec60c0bae71db108b",
+    "semantic_hash": "a04b548994f6e85ec60c0bae71db108b"
+  },
+  "src/test/java/org/almond/minecraftgit/selection/SelectionMetadataStoreTest.java": {
+    "mtime": 1795360622.177678,
+    "seen": 1795364298.2133484,
+    "ast_hash": "6268a38a6b5f477384cc1d32a02d6cd5",
+    "semantic_hash": "6268a38a6b5f477384cc1d32a02d6cd5"
+  },
+  "src/test/java/org/almond/minecraftgit/serialization/BlockStateCodecTest.java": {
+    "mtime": 1795360622.187191,
+    "seen": 1795364298.2136045,
+    "ast_hash": "9e71195d78eb452505fd095e702c1793",
+    "semantic_hash": "9e71195d78eb452505fd095e702c1793"
+  },
+  "src/test/java/org/almond/minecraftgit/serialization/CsvLineTest.java": {
+    "mtime": 1795360622.1977267,
+    "seen": 1795364298.2138972,
+    "ast_hash": "994621355e3f2417beba7d0d3f662f31",
+    "semantic_hash": "994621355e3f2417beba7d0d3f662f31"
+  },
+  "src/test/java/org/almond/minecraftgit/serialization/QuadrantCsvTest.java": {
+    "mtime": 1795360622.20624,
+    "seen": 1795364298.2141786,
+    "ast_hash": "e20d617682a903f9c099e43f4c42b30b",
+    "semantic_hash": "e20d617682a903f9c099e43f4c42b30b"
+  },
+  "src/test/java/org/almond/minecraftgit/serialization/QuadrantTest.java": {
+    "mtime": 1795360622.2172916,
+    "seen": 1795364298.21447,
+    "ast_hash": "b205f9c205073feffba43580dcb8c4a4",
+    "semantic_hash": "b205f9c205073feffba43580dcb8c4a4"
+  },
+  "src/test/java/org/almond/minecraftgit/staging/SnapshotStoreTest.java": {
+    "mtime": 1795360622.2238011,
+    "seen": 1795364298.214762,
+    "ast_hash": "11b0cf0574c13042cab48d8478b9ccf2",
+    "semantic_hash": "11b0cf0574c13042cab48d8478b9ccf2"
+  },
+  "src/test/java/org/almond/minecraftgit/staging/StagingServiceTest.java": {
+    "mtime": 1795360622.2298076,
+    "seen": 1795364298.2150006,
+    "ast_hash": "cabd3701a6d2b12c2e5f026e454dbf2a",
+    "semantic_hash": "cabd3701a6d2b12c2e5f026e454dbf2a"
+  },
+  "src/test/java/org/almond/minecraftgit/status/StatusServiceTest.java": {
+    "mtime": 1795360622.238556,
+    "seen": 1795364298.2152314,
+    "ast_hash": "3260208cdf4569acb2a1280e9556c50a",
+    "semantic_hash": "3260208cdf4569acb2a1280e9556c50a"
+  },
+  "src/test/java/org/almond/minecraftgit/sync/PullServiceTest.java": {
+    "mtime": 1795360622.2460804,
+    "seen": 1795364298.2154796,
+    "ast_hash": "e683aae95436cf5a142d1eda2d821f70",
+    "semantic_hash": "e683aae95436cf5a142d1eda2d821f70"
+  },
+  "src/test/java/org/almond/minecraftgit/world/ApplyPlanTest.java": {
+    "mtime": 1795360622.2535923,
+    "seen": 1795364298.2157178,
+    "ast_hash": "4d454a1e4a023e6dde342a3bc8babed3",
+    "semantic_hash": "4d454a1e4a023e6dde342a3bc8babed3"
+  }
+}

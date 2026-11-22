@@ -1,0 +1,13 @@
+# Ignore note folders
+Documentation/
+Development-Notes/
+
+# Ignore Gradle
+*gradle*
+gradle/
+
+# Ignore Utils
+Utils/
+
+# Ignore Github actions
+.github/
